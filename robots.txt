@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vinicalsouza.github.io/blog-vinicius/sitemap.xml
