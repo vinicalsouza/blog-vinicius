@@ -6,15 +6,7 @@ document.querySelectorAll(".menu-btn").forEach(function (btn) {
   });
 });
 
-// Formulário de captura (demonstração, sem backend)
-document.querySelectorAll(".capture-form").forEach(function (form) {
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var msg = form.parentElement.querySelector(".form-msg");
-    if (msg) msg.textContent = "Obrigado! Em breve você receberá o conteúdo no seu e-mail. 🙏";
-    form.reset();
-  });
-});
+// Formulário de captura: envio real via FormSubmit para o Gmail do autor (sem interceptação)
 
 // Barra de progresso de leitura (páginas de artigo)
 var progress = document.querySelector(".progress");
