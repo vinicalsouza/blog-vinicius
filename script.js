@@ -43,19 +43,27 @@ if (ouvirBtn) {
       var titulo = document.querySelector(".article-hero h1");
       var texto = (titulo ? titulo.innerText + ". " : "") + corpo.innerText;
       var partes = texto.match(/[^.!?…]+[.!?…]+/g) || [texto];
-      window.speechSynthesis.cancel();
+      var vozes = window.speechSynthesis.getVoices();
+      var vozPt = null;
+      for (var i = 0; i < vozes.length; i++) {
+        if (vozes[i].lang && vozes[i].lang.toLowerCase().indexOf("pt") === 0) { vozPt = vozes[i]; break; }
+      }
       var falas = [];
       partes.forEach(function (frase) {
         var f = frase.trim();
         if (!f) return;
         var u = new SpeechSynthesisUtterance(f);
         u.lang = "pt-BR";
+        if (vozPt) u.voice = vozPt;
         u.rate = 1;
         falas.push(u);
       });
       if (!falas.length) return;
       falas[falas.length - 1].onend = encerrarLeitura;
       falas.forEach(function (u) { window.speechSynthesis.speak(u); });
+      // Chrome/Android às vezes inicia pausado — retomar resolve
+      setTimeout(function () { window.speechSynthesis.resume(); }, 100);
+      setTimeout(function () { window.speechSynthesis.resume(); }, 600);
       falando = true;
       ouvirBtn.setAttribute("aria-pressed", "true");
       ouvirBtn.textContent = "⏹️ Parar a leitura";
