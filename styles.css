@@ -192,3 +192,7 @@ footer p { color: var(--ink-soft); font-size: 0.9rem; max-width: 420px; margin-t
 }
 
 .ouvir-wrap { margin: 14px 0 4px; }
+
+.audio-wrap { margin: 10px 0 4px; }
+.audio-label { margin: 0 0 6px; font-weight: 600; }
+.audio-wrap audio { width: 100%; max-width: 520px; display: block; }

@@ -45,8 +45,25 @@ if (ouvirBtn) {
       var partes = texto.match(/[^.!?…]+[.!?…]+/g) || [texto];
       var vozes = window.speechSynthesis.getVoices();
       var vozPt = null;
-      for (var i = 0; i < vozes.length; i++) {
-        if (vozes[i].lang && vozes[i].lang.toLowerCase().indexOf("pt") === 0) { vozPt = vozes[i]; break; }
+      var i, v;
+      // 1ª preferência: voz do Google em português (mais natural)
+      for (i = 0; i < vozes.length; i++) {
+        v = vozes[i];
+        if (v.lang && v.lang.toLowerCase().indexOf("pt") === 0 && v.name.toLowerCase().indexOf("google") >= 0) { vozPt = v; break; }
+      }
+      // 2ª preferência: voz em português de rede (online, mais natural)
+      if (!vozPt) {
+        for (i = 0; i < vozes.length; i++) {
+          v = vozes[i];
+          if (v.lang && v.lang.toLowerCase().indexOf("pt") === 0 && v.localService === false) { vozPt = v; break; }
+        }
+      }
+      // 3ª preferência: qualquer voz em português
+      if (!vozPt) {
+        for (i = 0; i < vozes.length; i++) {
+          v = vozes[i];
+          if (v.lang && v.lang.toLowerCase().indexOf("pt") === 0) { vozPt = v; break; }
+        }
       }
       var falas = [];
       partes.forEach(function (frase) {
