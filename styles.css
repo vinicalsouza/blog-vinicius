@@ -190,3 +190,5 @@ footer p { color: var(--ink-soft); font-size: 0.9rem; max-width: 420px; margin-t
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   html { scroll-behavior: auto !important; }
 }
+
+.ouvir-wrap { margin: 14px 0 4px; }
