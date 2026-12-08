@@ -37,6 +37,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://vinicalsouza.github.io/blog-vinicius/artigo-5.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://vinicalsouza.github.io/blog-vinicius/fe-em-movimento.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
