@@ -1,14 +1,34 @@
 # Créditos e licenças — Blog do Vinícius
 
-Arquivo criado na auditoria de copyright de 2026-12-07.
+Arquivo criado na auditoria de copyright de 2026-12-07 e atualizado na curadoria de 2026-12-10.
 
 ## Textos
 
-Os 3 artigos do blog são **textos originais**, escritos a partir do material do próprio autor (Vinícius Almendanha de Souza). Amostragem verificada na auditoria de 2026-12-07: nenhuma cópia literal encontrada na web.
+Os 8 artigos do blog são **textos originais**, escritos a partir do material do próprio autor (Vinícius Almendanha de Souza). Amostragem verificada na auditoria de 2026-12-07: nenhuma cópia literal encontrada na web.
 
 ## Imagens (pasta `assets/`)
 
 - `hero.jpg`, `campo.jpg`, `artigo1.jpg`, `artigo2.jpg`, `artigo3.jpg`, `artigo4.jpg`, `artigo5.jpg`, `artigo6.jpg`, `artigo7.jpg`, `artigo8.jpg`: ilustrações **geradas por IA** para este blog.
-- `capa-*.jpg`: capas dos produtos do próprio autor (Fé em Movimento, Kit Sites Prontos, HTML na Prática, Informática sem Medo, Currículo e LinkedIn TI, Passei na FATEC), geradas por IA — registros de geração preservados em `~/workspace/capas-produtos/` (arquivos `media-generation-*.json`) e nas pastas de cada produto.
+- `capa-*.jpg`: capas dos produtos do próprio autor, geradas por IA — registros de geração preservados em `~/workspace/capas-produtos/` (arquivos `media-generation-*.json`) e nas pastas de cada produto. Capas atuais (17):
+  - `capa-agentes-ia-na-pratica.jpg` — Agentes de IA na Prática
+  - `capa-curriculo-linkedin-ti.jpg` — Currículo e LinkedIn para Profissionais de TI
+  - `capa-disciplina-e-fe.jpg` — Disciplina e Fé
+  - `capa-fe-em-movimento.jpg` — Fé em Movimento
+  - `capa-html-na-pratica.jpg` — HTML na Prática
+  - `capa-informatica-sem-medo.jpg` — Informática sem Medo
+  - `capa-kit-pc-lento.jpg` — Kit Prático: Diagnóstico e Otimização de PC e Notebook Lento
+  - `capa-kit-planilhas-ti.jpg` — Kit de Planilhas de Suporte de TI
+  - `capa-kit-sites-prontos.jpg` — Kit Sites Prontos para Pequenos Negócios
+  - `capa-lenha-na-fornalha.jpg` — Lenha na Fornalha
+  - `capa-mentalidade-e-renda-extra.jpg` — Mentalidade e Renda Extra
+  - `capa-passei-na-fatec.jpg` — Passei na FATEC
+  - `capa-planilha-uber.jpg` — Planilha de Controle de Turnos e Lucro Real
+  - `capa-retrospectiva-tech-2026.jpg` — Retrospectiva Tech 2026
+  - `capa-revista-forja-tech.jpg` — Revista Forja Tech
+  - `capa-riqueza-nao-vem-de-graca.jpg` — Riqueza Não Vem de Graça
+  - `capa-suporte-ti-na-pratica.jpg` — Suporte de TI na Prática
+- `terraform-aws-kit.jpg`: capa do kit Terraform AWS na Prática, do próprio autor.
+- `selo-fatec.jpg`: selo de desempenho criado pelo autor para a página de transparência da FATEC.
+- `servicos-formatacao.jpg`: imagem dos Serviços de TI do autor.
 
 Nenhuma imagem de terceiro é usada neste blog.

@@ -138,7 +138,11 @@ header { position: sticky; top: 0; z-index: 50; background: var(--header-bg); ba
 .cta-inner p { color: var(--ink-soft); margin-bottom: 20px; }
 .back-link { display: inline-block; margin-top: 28px; font-weight: 700; color: var(--accent); text-decoration: none; }
 .related { max-width: 820px; margin: 0 auto; padding: 10px 20px 0; }
+.related > h2 { font-size: 1.4rem; margin-top: 30px; }
 .related .articles { grid-template-columns: repeat(2, 1fr); }
+#receber { padding-top: 0; }
+.vitrine-link { text-align: center; margin-top: 30px; }
+.vitrine-link .lead { margin: 0 auto 18px; }
 
 .cta-contact { margin-top: 16px; font-size: 0.92rem; color: var(--ink-soft); }
 .cta-contact a { color: var(--accent); font-weight: 700; }
