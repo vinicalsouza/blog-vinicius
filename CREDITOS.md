@@ -4,11 +4,11 @@ Arquivo criado na auditoria de copyright de 2026-12-07 e atualizado na curadoria
 
 ## Textos
 
-Os 8 artigos do blog são **textos originais**, escritos a partir do material do próprio autor (Vinícius Almendanha de Souza). Amostragem verificada na auditoria de 2026-12-07: nenhuma cópia literal encontrada na web.
+Os 9 artigos do blog são **textos originais**, escritos a partir do material do próprio autor (Vinícius Almendanha de Souza). Amostragem verificada na auditoria de 2026-12-07: nenhuma cópia literal encontrada na web.
 
 ## Imagens (pasta `assets/`)
 
-- `hero.jpg`, `campo.jpg`, `artigo1.jpg`, `artigo2.jpg`, `artigo3.jpg`, `artigo4.jpg`, `artigo5.jpg`, `artigo6.jpg`, `artigo7.jpg`, `artigo8.jpg`: ilustrações **geradas por IA** para este blog.
+- `hero.jpg`, `campo.jpg`, `artigo1.jpg`, `artigo2.jpg`, `artigo3.jpg`, `artigo4.jpg`, `artigo5.jpg`, `artigo6.jpg`, `artigo7.jpg`, `artigo8.jpg`, `artigo9.jpg`: ilustrações **geradas por IA** para este blog.
 - `capa-*.jpg`: capas dos produtos do próprio autor, geradas por IA — registros de geração preservados em `~/workspace/capas-produtos/` (arquivos `media-generation-*.json`) e nas pastas de cada produto. Capas atuais (17):
   - `capa-agentes-ia-na-pratica.jpg` — Agentes de IA na Prática
   - `capa-curriculo-linkedin-ti.jpg` — Currículo e LinkedIn para Profissionais de TI
