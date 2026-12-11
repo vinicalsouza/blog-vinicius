@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQSJFX4TKT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-WQSJFX4TKT");
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Kit com 6 projetos completos de Terraform na AWS — VPC+EC2, S3+CloudFront, Lambda, ALB com Auto Scaling, CRUD serverless e GitOps — validados com Checkov." />
+    <meta property="og:title" content="Terraform AWS na Prática — Kit de Projetos (6 projetos validados)" />
+    <meta property="og:description" content="6 projetos completos de Terraform na AWS, prontos para estudar, rodar e adaptar — código comentado em português, validado e organizado." />
+    <meta property="og:type" content="product" />
+    <meta property="og:url" content="https://vinicalsouza.github.io/blog-vinicius/terraform-aws-na-pratica-monetizze.html" />
+    <link rel="canonical" href="https://vinicalsouza.github.io/blog-vinicius/terraform-aws-na-pratica-monetizze.html" />
+    <meta property="og:image" content="https://vinicalsouza.github.io/blog-vinicius/assets/terraform-aws-kit.jpg" />
+    <link rel="icon" href="data:," />
+    <title>Terraform AWS na Prática — kit com 6 projetos validados</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <nav class="nav" aria-label="Navegação principal">
+          <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+          <button class="menu-btn" aria-label="Abrir menu">☰</button>
+          <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#artigos">Artigos</a></li>
+            <li><a href="index.html#pilares">Pilares</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="servicos-ti.html">Serviços</a></li>
+            <li><a href="index.html#sobre">Sobre o autor</a></li>
+            <li><a href="index.html#receber">Receber conteúdo</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="article-hero">
+        <div class="wrap">
+          <span class="eyebrow">Kit digital · Terraform · AWS</span>
+          <h1>Terraform AWS na Prática — Kit de Projetos</h1>
+          <div class="article-meta">
+            <span>Por Vinícius Almendanha de Souza</span>
+            <span>Produto digital</span>
+            <span>Venda e entrega pela Monetizze</span>
+          </div>
+          <img class="product-cover" src="assets/terraform-aws-kit.jpg" alt="Capa do produto Terraform AWS na Prática — Kit de Projetos" />
+        </div>
+      </div>
+
+      <article class="article-body">
+        <p><strong>6 projetos completos de Terraform na AWS, prontos para estudar, rodar e adaptar — código comentado em português, validado e organizado.</strong></p>
+        <p>Este kit nasceu da prática: são projetos construídos a partir do que aprendi nos workshops do <strong>AWS User Groups</strong>, transformados em material de estudo completo para quem quer sair dos cliques no console e dominar infraestrutura como código de verdade.</p>
+        <p>Todos os projetos passaram pelas validações oficiais antes de entrar no kit: <strong><code>terraform fmt</code>, <code>terraform validate</code> e Checkov, com 0 falhas</strong>.</p>
+        <h2>Os 6 projetos do kit</h2>
+        <ol>
+          <li><strong>VPC com EC2 e servidor web (Nginx)</strong> — VPC com 2 subnets públicas em AZs diferentes, Internet Gateway, Security Group com SSH restrito e EC2 configurada automaticamente via <code>user_data</code>. <a href="https://github.com/vinicalsouza/terraform-aws-workshop" target="_blank" rel="noopener">Ver no GitHub</a></li>
+          <li><strong>Site estático com S3 e CloudFront</strong> — bucket S3 privado servindo o site pelo CloudFront com Origin Access Control (OAC), do jeito seguro. <a href="https://github.com/vinicalsouza/terraform-aws-workshop" target="_blank" rel="noopener">Ver no GitHub</a></li>
+          <li><strong>API serverless com Lambda e API Gateway</strong> — Lambda em Python atrás de uma API HTTP, com IAM Role de privilégio mínimo. <a href="https://github.com/vinicalsouza/terraform-aws-workshop" target="_blank" rel="noopener">Ver no GitHub</a></li>
+          <li><strong>ALB com Auto Scaling (resiliência)</strong> — Load Balancer com health check, Launch Template e Auto Scaling Group que substitui instâncias com falha sozinho, sem nenhum SSH exposto. <a href="https://github.com/vinicalsouza/terraform-alb-autoscaling" target="_blank" rel="noopener">Ver no GitHub</a></li>
+          <li><strong>CRUD serverless com Lambda (Node.js 20) e DynamoDB</strong> — API completa de ordens de serviço (POST/GET/PUT/DELETE), com as boas práticas de serverless: cliente do DynamoDB fora do handler e IAM de menor privilégio. <a href="https://github.com/vinicalsouza/terraform-serverless-crud" target="_blank" rel="noopener">Ver no GitHub</a></li>
+          <li><strong>Pipeline GitOps com GitHub Actions</strong> — plan em Pull Request, apply em push na <code>main</code>, autenticação via OIDC (sem access key) e um bucket S3 seguro (KMS + versionamento) como exemplo. <a href="https://github.com/vinicalsouza/terraform-gitops-pipeline" target="_blank" rel="noopener">Ver no GitHub</a></li>
+        </ol>
+        <p>Cada projeto acompanha <strong>README próprio em português</strong> explicando a arquitetura, os comandos passo a passo e os custos estimados. O kit inclui ainda um <strong>guia do comprador</strong> (LEIA-ME) com a ordem de estudo sugerida e um arquivo de <strong>licença</strong> claro: você pode usar o código livremente nos seus projetos próprios e comerciais.</p>
+        <h2>Para quem é</h2>
+        <ul>
+          <li>Para quem está estudando AWS e Terraform e quer projetos reais para praticar, em vez de exemplos soltos;</li>
+          <li>Para profissionais de suporte/infraestrutura que querem migrar para nuvem com um portfólio prático nas mãos;</li>
+          <li>Para quem quer código limpo, seguro e comentado como ponto de partida dos próprios projetos.</li>
+        </ul>
+        <h2>Transparência total (leia antes de comprar)</h2>
+        <ul>
+          <li>Este é um <strong>material de estudo prático</strong>, construído a partir de workshops da comunidade AWS User Groups. <strong>Não é um curso oficial da AWS nem da HashiCorp</strong> e não tenho afiliação com essas empresas;</li>
+          <li><strong>Nenhuma promessa milagrosa:</strong> este kit <strong>não garante emprego, certificação nem renda</strong>. Ele entrega código de qualidade e um caminho de estudo — o resultado depende do seu esforço, como tudo na vida;</li>
+          <li>Você precisa de <strong>conta própria na AWS e Terraform instalado</strong>. Os recursos criados podem gerar custos na sua conta (os READMEs estimam cada um); rodar <code>apply</code> e <code>destroy</code> é responsabilidade sua, e o guia ensina a apagar tudo ao fim de cada estudo;</li>
+          <li>A licença permite usar o código nos seus projetos, mas <strong>proíbe revender ou redistribuir este kit como produto</strong>.</li>
+        </ul>
+        <h2>Sobre o autor</h2>
+        <p><strong>Vinícius Almendanha de Souza</strong> é analista de suporte de TI com mais de 10 anos de experiência em infraestrutura e redes, estudante de Sistemas para Internet na FATEC São Roque e atende São Roque e região com serviços de TI. <a href="index.html#sobre">Conheça o autor</a></p>
+        <h2>Entrega e garantia</h2>
+        <p>Este é um produto digital: nada chega pelo correio. Assim que o pagamento é confirmado, o acesso é liberado na área de membros da plataforma de venda e pelo e-mail cadastrado na compra. Você recebe o kit completo em arquivo ZIP: os 6 projetos de Terraform (código-fonte comentado e README de cada um), o guia do comprador e a licença de uso.</p>
+        <p><strong>Garantia incondicional de 7 dias:</strong> dentro de 7 dias corridos a partir da compra, você pode pedir o reembolso total direto pela plataforma, sem precisar justificar.</p>
+        <h2>Sua opinião vale ouro</h2>
+        <p>Já comprou este produto? Conte pra gente o que achou — conteúdo, capa, formato e preço. Sua avaliação ajuda a melhorar as próximas edições: <a href="https://docs.google.com/forms/d/e/1FAIpQLSc9dkcPNC_MmEghwBLlDldL6R5odMhf77xBd8hRZWYqQ2xjRA/viewform" target="_blank" rel="noopener">responder ao formulário de feedback</a>. Leva 1 minutinho!</p>
+      </article>
+
+      <div class="cta-box">
+        <div class="cta-inner">
+          <h3>Comece agora</h3>
+          <p class="price">R$ 47,00</p>
+          <p>Pagamento seguro e acesso ao produto após a confirmação do pagamento, direto pela Monetizze.</p>
+          <a class="btn btn-gold" href="https://app.monetizze.com.br/r/AUE25885649" target="_blank" rel="noopener">Comprar agora</a>
+          <p class="cta-contact">Dúvidas antes de comprar? <a href="mailto:vinicalmendanha@gmail.com">Escrever por e-mail</a></p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+            <p>Tecnologia todo dia: história, IA, lançamentos e dicas práticas de TI — fatos verificados, com fonte e sem enrolação.</p>
+          </div>
+          <ul class="footer-links">
+            <li><a href="artigo-1.html">Mentalidade</a></li>
+            <li><a href="artigo-2.html">Dias difíceis</a></li>
+            <li><a href="artigo-3.html">Ritual diário</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+          </ul>
+        </div>
+        <p class="copyright">© 2026 Blog Forja Tech · Vinícius Almendanha de Souza · São Roque-SP</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
