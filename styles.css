@@ -200,3 +200,19 @@ footer p { color: var(--ink-soft); font-size: 0.9rem; max-width: 420px; margin-t
 .audio-wrap { margin: 10px 0 4px; }
 .audio-label { margin: 0 0 6px; font-weight: 600; }
 .audio-wrap audio { width: 100%; max-width: 520px; display: block; }
+
+/* ===== ForjaCampo — widget de FAQ (autoatendimento) ===== */
+.fc-faq { color-scheme: only light; border: 2px solid #e8720c; border-radius: 16px; background: #fffaf3; padding: 20px; margin: 24px 0; }
+.fc-faq [hidden] { display: none !important; }
+.fc-faq .fc-faq-hello { margin: 0 0 14px; font-weight: 600; color: #23201a; -webkit-text-fill-color: #23201a; }
+.fc-faq .fc-faq-list { display: grid; gap: 10px; }
+.fc-faq .fc-faq-q { min-height: 48px; padding: 12px 16px; text-align: left; font: inherit; font-weight: 600; color: #7c2d12; -webkit-text-fill-color: #7c2d12; background: #ffffff; border: 2px solid #e8720c; border-radius: 12px; cursor: pointer; }
+.fc-faq .fc-faq-q:hover { background: #ffedd5; }
+.fc-faq .fc-faq-q:focus-visible, .fc-faq .fc-faq-back:focus-visible, .fc-faq .fc-faq-cta:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
+.fc-faq .fc-faq-answer { color: #23201a; -webkit-text-fill-color: #23201a; }
+.fc-faq .fc-faq-answer p { margin: 0 0 12px; color: #23201a; -webkit-text-fill-color: #23201a; }
+.fc-faq .fc-faq-answer strong { color: #23201a; -webkit-text-fill-color: #23201a; }
+.fc-faq .fc-faq-cta { display: inline-block; min-height: 48px; padding: 12px 18px; margin: 4px 0 12px; font-weight: 700; color: #201304; -webkit-text-fill-color: #201304; background: #e8720c; border-radius: 12px; text-decoration: none; }
+.fc-faq .fc-faq-cta:hover { background: #f5851f; }
+.fc-faq .fc-faq-back { min-height: 48px; padding: 10px 16px; font: inherit; font-weight: 600; color: #7c2d12; -webkit-text-fill-color: #7c2d12; background: #ffffff; border: 2px solid #e8720c; border-radius: 12px; cursor: pointer; }
+.fc-faq .fc-faq-back:hover { background: #ffedd5; }
