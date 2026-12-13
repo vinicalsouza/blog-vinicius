@@ -118,23 +118,6 @@
 <!-- ForjaCampo · Widget de FAQ guiado por botões — 100% estático (HTML+CSS+JS inline), zero chamada de rede. Trecho reutilizável: venda/faq-widget.html -->
 
 <section class="fc-faq" aria-label="Atendimento rápido do ForjaCampo">
-  <style>
-    @scope {
-      [hidden] { display: none !important; }
-      :scope { border: 2px solid #e8720c; border-radius: 16px; background: #fffaf3; padding: 20px; margin: 24px 0; }
-      .fc-faq-hello { margin: 0 0 14px; font-weight: 600; color: #23201a; }
-      .fc-faq-list { display: grid; gap: 10px; }
-      .fc-faq-q { min-height: 48px; padding: 12px 16px; text-align: left; font: inherit; font-weight: 600; color: #7c2d12; background: #ffffff; border: 2px solid #e8720c; border-radius: 12px; cursor: pointer; }
-      .fc-faq-q:hover { background: #ffedd5; }
-      .fc-faq-q:focus-visible, .fc-faq-back:focus-visible, .fc-faq-cta:focus-visible { outline: 3px solid #b45309; outline-offset: 2px; }
-      .fc-faq-answer { color: #23201a; }
-      .fc-faq-answer p { margin: 0 0 12px; }
-      .fc-faq-cta { display: inline-block; min-height: 48px; padding: 12px 18px; margin: 4px 0 12px; font-weight: 700; color: #201304; background: #e8720c; border-radius: 12px; text-decoration: none; }
-      .fc-faq-cta:hover { background: #f5851f; }
-      .fc-faq-back { min-height: 48px; padding: 10px 16px; font: inherit; font-weight: 600; color: #7c2d12; background: transparent; border: 2px solid #e8720c; border-radius: 12px; cursor: pointer; }
-      .fc-faq-back:hover { background: #ffedd5; }
-    }
-  </style>
   <p class="fc-faq-hello">Olá! Sou o assistente rápido do ForjaCampo. Toque numa dúvida:</p>
   <div class="fc-faq-list" id="fcFaqList">
     <button type="button" class="fc-faq-q" data-fc-faq="offline">Funciona offline no celular?</button>
