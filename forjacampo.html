@@ -120,6 +120,7 @@
 <section class="fc-faq" aria-label="Atendimento rápido do ForjaCampo">
   <style>
     @scope {
+      [hidden] { display: none !important; }
       :scope { border: 2px solid #e8720c; border-radius: 16px; background: #fffaf3; padding: 20px; margin: 24px 0; }
       .fc-faq-hello { margin: 0 0 14px; font-weight: 600; color: #23201a; }
       .fc-faq-list { display: grid; gap: 10px; }
@@ -146,9 +147,19 @@
     <div id="fcFaqAnswerText"></div>
     <button type="button" class="fc-faq-back" id="fcFaqBack">← Voltar às dúvidas</button>
   </div>
+  <noscript>
+    <div class="fc-faq-answer">
+      <p><strong>Funciona offline no celular?</strong> Sim, 100% offline: depois de aberto ou instalado, o ForjaCampo funciona sem internet e os dados ficam no seu aparelho, sem nuvem e sem cadastro.</p>
+      <p><strong>Tem mensalidade ou é pagamento único?</strong> Pagamento único: R$ 57,00 (lançamento: R$ 47,00). Sem mensalidade e sem anuidade.</p>
+      <p><strong>Como instalar na tela inicial do Android?</strong> Abra a demonstração no Chrome, toque no menu ⋮ e em “Adicionar à tela inicial”.</p>
+      <p><strong>Como funciona o backup JSON e a troca de aparelho?</strong> Em Ajustes, exporte o backup (arquivo JSON) e guarde onde quiser; no aparelho novo, importe o arquivo e clientes, catálogo e orçamentos voltam. Importar substitui os dados atuais, com confirmação.</p>
+      <p><strong>Qual a diferença da gratuita para a completa?</strong> A gratuita tem 2 fluxos de diagnóstico e limites de uso; a completa libera 5+ fluxos, tudo ilimitado, editor de modelos de checklist próprios e PDF sem selo.</p>
+    </div>
+  </noscript>
 </section>
 <script>
   (function () {
+    function fcFaqInit() {
     var answers = {
       offline: "<p><strong>Sim, 100% offline.</strong> Depois de aberto ou instalado, o ForjaCampo funciona sem internet: diagnóstico, checklists, orçamentos e histórico. Seus dados ficam salvos no próprio aparelho — sem nuvem, sem cadastro e sem login. Você só precisa de internet para baixar o app e para enviar mensagens no WhatsApp.</p>",
       preco: "<p><strong>É pagamento único.</strong> A versão completa custa R$ 57,00 — e está em oferta de lançamento por <strong>R$ 47,00</strong>. Sem mensalidade, sem anuidade e sem renovação: pagou uma vez, a versão completa é sua para sempre.</p>",
@@ -177,6 +188,12 @@
       list.hidden = false;
       if (lastButton) lastButton.focus();
     });
+    }
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", fcFaqInit);
+    } else {
+      fcFaqInit();
+    }
   })();
 </script>
 
