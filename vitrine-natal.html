@@ -154,6 +154,18 @@
       .how { padding: 26px 0 6px; }
       .how ol { max-width: 680px; margin: 10px auto 0; color: var(--ink-soft); }
       .how h2, .trust h2 { text-align: center; margin-bottom: 6px; }
+
+      /* FAQ de objeções — responde a dúvida no ponto da decisão, sem sair da página */
+      .faq { padding: 26px 0 6px; }
+      .faq h2 { text-align: center; margin-bottom: 6px; }
+      .faq .faq-lead { text-align: center; color: var(--ink-soft); max-width: 680px; margin: 0 auto 14px; }
+      .faq details {
+        max-width: 680px; margin: 0 auto 10px;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+        padding: 14px 18px;
+      }
+      .faq summary { font-weight: 700; cursor: pointer; }
+      .faq details p { color: var(--ink-soft); margin: 8px 0 2px; font-size: 0.98rem; }
       .trust { padding: 20px 0 44px; text-align: center; }
       .trust p { color: var(--ink-soft); max-width: 680px; margin: 0 auto; }
       footer { border-top: 1px solid var(--line); padding: 22px 0 34px; text-align: center; color: var(--ink-soft); font-size: 0.92rem; }
@@ -310,6 +322,33 @@
             <li>Clique em comprar no produto que resolve o seu problema e, no checkout da Hotmart, cole o cupom no campo indicado.</li>
             <li>Confira o desconto de 20% aplicado e finalize — o acesso chega no seu e-mail.</li>
           </ol>
+        </div>
+      </section>
+
+      <section class="faq" aria-label="Perguntas rápidas antes de comprar">
+        <div class="wrap">
+          <h2>Perguntas rápidas antes de comprar</h2>
+          <p class="faq-lead">As dúvidas que mais travam a compra, respondidas aqui — sem precisar sair da página para perguntar.</p>
+
+          <details>
+            <summary>Como recebo o produto depois de pagar?</summary>
+            <p>O pagamento é processado pela Hotmart e, após a confirmação, o acesso ao produto chega no seu e-mail. É só seguir as instruções da mensagem para baixar ou acessar o conteúdo.</p>
+          </details>
+
+          <details>
+            <summary>Onde coloco o cupom NATAL20?</summary>
+            <p>No campo de cupom do checkout da Hotmart, antes de finalizar a compra. Cole <strong>NATAL20</strong>, confira se o desconto de 20% apareceu no valor e só então finalize. O cupom vale até 26/12/2026, às 23:59 — depois disso, os preços voltam ao normal.</p>
+          </details>
+
+          <details>
+            <summary>Não entendo muito de tecnologia. Consigo aplicar?</summary>
+            <p>Os materiais desta vitrine foram feitos para aplicar no mesmo dia, com passo a passo direto: o Kit PC Lento usa guias e checklists para você aplicar em casa, e o HTML na Prática é o primeiro passo para quem está começando. Leia a descrição do card do produto que resolve o seu problema antes de comprar — cada um tem um escopo bem específico.</p>
+          </details>
+
+          <details>
+            <summary>Estou em dúvida entre dois produtos. Qual escolho?</summary>
+            <p>Escolha pela dor mais urgente de hoje: PC lento, saber o lucro real dos turnos, turbinar currículo e LinkedIn para as vagas de janeiro, dar o primeiro passo em HTML ou usar agentes de IA no trabalho. Um problema resolvido agora vale mais do que dois materiais parados — você pode voltar para o próximo depois.</p>
+          </details>
         </div>
       </section>
 
