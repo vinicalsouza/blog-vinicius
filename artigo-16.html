@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQSJFX4TKT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-WQSJFX4TKT");
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Google lançou o Gemini Titanium, IA só para cibersegurança: achou 140 falhas no Chrome e mais de 100 zero-days em 48h. Veja o que muda para você." />
+    <meta property="og:title" content="Gemini Titanium: a IA do Google feita só para caçar falhas de segurança" />
+    <meta property="og:description" content="O Gemini Titanium é um modelo de IA dedicado à cibersegurança: encontrou 140 vulnerabilidades desconhecidas no Chromium, ajudou pesquisadores a achar mais de 100 zero-days em 48 horas e só está disponível para parceiros aprovados. Entenda os números, os limites e o que fazer hoje no seu PC." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://vinicalsouza.github.io/blog-vinicius/artigo-16.html" />
+    <link rel="canonical" href="https://vinicalsouza.github.io/blog-vinicius/artigo-16.html" />
+    <meta property="og:image" content="https://vinicalsouza.github.io/blog-vinicius/assets/artigo16.jpg" />
+    <link rel="icon" href="data:," />
+    <title>Gemini Titanium: a IA do Google feita só para caçar falhas — Blog Forja Tech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="progress"></div>
+    <header>
+      <div class="wrap">
+        <nav class="nav" aria-label="Navegação principal">
+          <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+          <button class="menu-btn" aria-label="Abrir menu">☰</button>
+          <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#artigos">Artigos</a></li>
+            <li><a href="index.html#pilares">Pilares</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="servicos-ti.html">Serviços</a></li>
+            <li><a href="index.html#sobre">Sobre o autor</a></li>
+            <li><a href="index.html#receber">Receber conteúdo</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="article-hero">
+        <div class="wrap">
+          <span class="eyebrow">Cibersegurança</span>
+          <h1>Gemini Titanium: a IA do Google feita só para caçar falhas de segurança</h1>
+          <div class="article-meta">
+            <span>Por Vinícius Almendanha de Souza</span>
+            <span>18 de dezembro de 2026</span>
+            <span>6 min de leitura</span>
+          </div>
+          <p class="ouvir-wrap"><button type="button" class="btn btn-ouvir" aria-pressed="false">🔊 Ouvir este artigo</button></p>
+          <div class="audio-wrap">
+            <p class="audio-label">🎧 Ouça o artigo em áudio, com voz natural:</p>
+            <audio controls preload="none" src="assets/artigo-16.mp3">Seu navegador não suporta áudio. <a href="assets/artigo-16.mp3">Baixe o arquivo MP3</a>.</audio>
+          </div>
+          <img src="assets/artigo16.jpg" alt="Ilustração de um escudo luminoso com uma lupa examinando linhas de código em uma tela escura, com ícones de falhas sendo encontrados e corrigidos com sinais de confirmação verdes e uma janela de navegador protegida ao fundo" />
+        </div>
+      </div>
+
+      <article class="article-body">
+        <p>Modelo de IA de uso geral escreve texto, resume e-mail e gera imagem. O que o Google anunciou em <strong>16 de dezembro</strong> é outra categoria: o <strong>Gemini Titanium</strong>, um modelo de fronteira criado <strong>só para cibersegurança</strong> — encontrar falhas em programas, testar se elas podem ser exploradas, gerar a correção e ajudar equipes de defesa. A justificativa do Google é direta: os ataques assistidos por IA aumentaram, os criminosos começaram a usar agentes para automatizar invasões, e a defesa padrão já não basta. Para quem, como eu, trabalha há mais de 10 anos com suporte de TI, infraestrutura e redes, a mensagem prática é simples: a corrida agora é entre a IA que ataca e a IA que defende — e o seu PC entra nessa história pelas atualizações.</p>
+
+        <h2>Um modelo, sete trabalhos de segurança</h2>
+        <p>O Titanium foi desenhado para cobrir, de ponta a ponta, sete capacidades: <strong>descoberta de vulnerabilidades, exploração (validar se a falha é explorável de verdade), teste de invasão (pentest), correção (patching), engenharia reversa de malware, apoio a operações de segurança e red teaming de sistemas de IA</strong> — isto é, atacar a própria IA para achar os pontos fracos antes dos outros. Nos testes divulgados pelo Google, ele marcou <strong>92,2% no SEC-bench Pro</strong> (descoberta de falhas), <strong>63,5% no ExploitBench PLUS</strong> (transformar falhas conhecidas do motor JavaScript do Chrome em ataques funcionais) e <strong>99,2% no SRE-Bench</strong> (engenharia reversa). São números do próprio Google, medidos nos benchmarks citados no anúncio — resultado forte, mas ainda sem replicação independente.</p>
+
+        <h2>Os números que chamam atenção: Chrome, Wiz e 48 horas</h2>
+        <p>Três resultados do anúncio merecem destaque. Primeiro, dentro de casa: a equipe de segurança do Chrome usou o Titanium, por meio do agente CodeMender, sobre o código do Chromium e ele encontrou <strong>140 vulnerabilidades antes desconhecidas</strong> — cinco vezes mais falhas verificadas do que os modelos concorrentes da mesma classe, segundo o Google, com correções consideradas melhores em mais de 97% dos casos. Segundo, fora de casa: cinco pesquisadores e grupos de segurança receberam o modelo por <strong>48 horas</strong> e, nesse período, descobriram e reportaram <strong>mais de 100 falhas zero-day</strong> em sistemas críticos na internet — tudo em processo de divulgação responsável, ou seja, os donos dos sistemas são avisados antes de os detalhes virem a público. Terceiro, na empresa de segurança Wiz, o Titanium achou em <strong>15 minutos</strong> uma rota escondida que permitia acesso não autorizado à nuvem, em um alvo onde mais de <strong>370 horas</strong> de testes com agentes anteriores não tinham encontrado nada crítico.</p>
+
+        <blockquote>Quando a IA do atacante trabalha 24 horas por dia, a defesa não pode continuar no ritmo de uma revisão manual por mês. A resposta do Google foi dar uma IA só para os defensores — mas com a porta bem trancada.</blockquote>
+
+        <h2>Por que você não vai usar o Titanium — e isso é de propósito</h2>
+        <p>Diferente do Gemini que você abre no celular, o Titanium <strong>não é um produto para o público</strong>: ele está disponível apenas para parceiros aprovados no <strong>Fairwind Beacon</strong>, uma nova camada do programa Fairwind do Google, com governança reforçada, critérios de elegibilidade mais rígidos e salvaguardas sob medida. O acesso é reservado a <strong>operadores de infraestrutura crítica, governos aliados e empresas autorizadas de red team e pesquisa de segurança</strong>. O preço divulgado é de <strong>US$ 6 por milhão de tokens de entrada e US$ 30 por milhão de tokens de saída</strong>, via API e pelo CodeMender. Faz sentido: uma ferramenta que sabe explorar falhas é, nas mãos erradas, uma arma — por isso o Google vende a capacidade junto com a auditoria de quem usa.</p>
+
+        <h2>O que isso muda para quem só usa PC e celular</h2>
+        <p>Você não vai tocar no Titanium, mas vai sentir o efeito dele de dois jeitos. O lado bom: navegadores, sistemas e serviços testados com esse tipo de modelo tendem a receber <strong>correções de segurança mais rápidas e em maior volume</strong> — o pipeline do Chrome, por exemplo, já passou de 2 mil correções de segurança em 2026, e o Google espera acelerar esse ritmo. O lado que exige atenção: se os defensores ganharam uma IA dessas, os atacantes também estão automatizando — e a falha que a IA encontra primeiro, dos dois lados, é justamente a do <strong>programa desatualizado</strong>. É o mesmo recado do artigo sobre a <a href="artigo-13.html">falha no Narrador do Windows</a> e do guia do <a href="artigo-7.html">Patch Tuesday de dezembro</a>: atualização pendente é porta aberta com endereço conhecido.</p>
+
+        <h2>Na prática: como aplicar isso hoje</h2>
+        <p>A sua versão caseira do Titanium é um ritual de 10 minutos: <strong>atualize</strong> o sistema, o navegador e os programas que você usa todo dia; <strong>ative a verificação em duas etapas</strong> nas contas importantes; e <strong>confira se o backup</strong> dos seus arquivos essenciais está em dia. Para transformar isso em rotina sem depender da memória, eu organizei o <a href="kit-pc-lento.html?utm_source=blog&amp;utm_medium=organico&amp;utm_campaign=artigo-16-titanium">Kit Prático de Diagnóstico e Otimização de PC e Notebook Lento</a>, com guias e checklists de manutenção e desempenho — o mesmo passo a passo que uso no suporte real, hoje somado aos meus estudos em Sistemas para Internet na FATEC São Roque. Até 26/12, ele está com 20% OFF com o cupom <strong>NATAL20</strong>: de R$ 24,90 por <strong>R$ 19,92</strong>. E se o seu computador está lento ou desatualizado e você é de São Roque, Mairinque ou Alumínio, meu <a href="servicos-ti.html">serviço local de TI</a> faz essa revisão completa para você.</p>
+        <p>📚 Fonte: Google (blog oficial) — “Introducing Gemini Titanium for frontier cyber defense”, de Raluca Ada Popa, Google DeepMind (publicado em 16 de dezembro de 2026), consultado em 18 de dezembro de 2026: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">anúncio oficial no blog do Google</a></p>
+        <p>📚 Fonte: 9to5Google — “Gemini Titanium is Google’s new frontier cybersecurity model” (publicado em 16 de dezembro de 2026), consultado em 18 de dezembro de 2026 — preço da API e ausência de planos de lançamento como modelo principal do Gemini: <a href="https://9to5google.com/2026/12/16/gemini-titanium/" target="_blank" rel="noopener">matéria no 9to5Google</a></p>
+      </article>
+
+      <div class="cta-box">
+        <div class="cta-inner">
+          <h3>Sua defesa hoje é atualização em dia — faça o checklist completo</h3>
+          <p>O <strong>Kit Prático de Diagnóstico e Otimização de PC e Notebook Lento</strong> traz guias e checklists para diagnosticar, otimizar e manter o seu computador em dia, no passo a passo do suporte de verdade. Até 26/12, com o cupom <strong>NATAL20</strong>: de R$ 24,90 por <strong>R$ 19,92</strong>.</p>
+          <a class="btn" href="https://pay.hotmart.com/T108881997T?utm_source=blog&amp;utm_medium=artigo&amp;utm_campaign=caca_caixa" target="_blank" rel="noopener">Quero o Kit PC Lento — R$ 19,92 com NATAL20</a>
+          <p class="cta-contact">Já é cliente? <a href="https://docs.google.com/forms/d/e/1FAIpQLSc9dkcPNC_MmEghwBLlDldL6R5odMhf77xBd8hRZWYqQ2xjRA/viewform" target="_blank" rel="noopener">Avalie um produto e ajude a melhorar as próximas edições</a></p>
+          <p class="cta-contact">Prefere falar antes? <a href="mailto:vinicalmendanha@gmail.com">Escrever por e-mail</a></p>
+        </div>
+        <a class="back-link" href="index.html#artigos">← Voltar para os artigos</a>
+      </div>
+
+      <div class="related">
+        <h2>Continue lendo</h2>
+        <div class="articles">
+          <a class="post-card" href="artigo-13.html">
+            <img src="assets/artigo13.jpg" alt="Notebook com tela bloqueada, ícone de acessibilidade com ondas de som, escudo e sinal de confirmação da atualização" />
+            <div class="post-body">
+              <div class="post-meta">Suporte de TI na prática · 6 min</div>
+              <h3>Falha no Narrador do Windows: como conferir se o seu PC já recebeu a correção de dezembro</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+          <a class="post-card" href="artigo-7.html">
+            <img src="assets/artigo7.jpg" alt="Notebook com escudo de atualização do Windows e uma folha de checklist ao lado" />
+            <div class="post-body">
+              <div class="post-meta">Suporte de TI na prática · 6 min</div>
+              <h3>Patch Tuesday de dezembro: atualize o Windows hoje, do jeito certo</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+            <p>Tecnologia todo dia: história, IA, lançamentos e dicas práticas de TI — fatos verificados, com fonte e sem enrolação.</p>
+          </div>
+          <ul class="footer-links">
+            <li><a href="artigo-1.html">Mentalidade</a></li>
+            <li><a href="artigo-2.html">Dias difíceis</a></li>
+            <li><a href="artigo-3.html">Ritual diário</a></li>
+            <li><a href="artigo-4.html">Primeiro site do mundo</a></li>
+            <li><a href="artigo-5.html">Gemini 4 Live</a></li>
+            <li><a href="artigo-6.html">Auto Browse no AI Plus</a></li>
+            <li><a href="artigo-7.html">Patch Tuesday de dezembro</a></li>
+            <li><a href="artigo-8.html">ia-Marcas do INPI</a></li>
+            <li><a href="artigo-9.html">Roaming de IoT até 2030</a></li>
+            <li><a href="artigo-10.html">GPT-6.3 Astra</a></li>
+            <li><a href="artigo-11.html">Painel do PERT da Anatel</a></li>
+            <li><a href="artigo-12.html">Instituto Nacional de IA (INIA)</a></li>
+            <li><a href="artigo-13.html">Falha no Narrador do Windows</a></li>
+            <li><a href="artigo-14.html">IA que não escreve, decide</a></li>
+            <li><a href="artigo-15.html">IA saiu da tela: padrão MHS</a></li>
+            <li><a href="artigo-16.html">Gemini Titanium: IA caçadora de falhas</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+          </ul>
+        </div>
+        <p class="copyright">© 2026 Blog Forja Tech · Vinícius Almendanha de Souza · São Roque-SP</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
