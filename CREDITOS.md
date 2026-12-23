@@ -30,5 +30,6 @@ Os 10 artigos do blog são **textos originais**, escritos a partir do material d
 - `terraform-aws-kit.jpg`: capa do kit Terraform AWS na Prática, do próprio autor.
 - `selo-fatec.jpg`: selo de desempenho criado pelo autor para a página de transparência da FATEC.
 - `servicos-formatacao.jpg`: imagem dos Serviços de TI do autor.
+- `artigo21.jpg`: capa tipográfica composta pelo autor (identidade visual do blog, sem imagem de terceiros), criada em 2026-12-23 para substituir a imagem de serviços que havia sido reaproveitada na publicação do artigo 21.
 
 Nenhuma imagem de terceiro é usada neste blog.
