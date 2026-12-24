@@ -9,13 +9,14 @@ Os 10 artigos do blog são **textos originais**, escritos a partir do material d
 ## Imagens (pasta `assets/`)
 
 - `hero.jpg`, `campo.jpg`, `artigo1.jpg`, `artigo2.jpg`, `artigo3.jpg`, `artigo4.jpg`, `artigo5.jpg`, `artigo6.jpg`, `artigo7.jpg`, `artigo8.jpg`, `artigo9.jpg`, `artigo10.jpg`, `artigo11.jpg`, `artigo12.jpg`, `artigo13.jpg`, `artigo14.jpg`, `artigo15.jpg`, `artigo16.jpg`, `artigo17.jpg`, `artigo18.jpg`, `artigo19.jpg`, `artigo20.jpg`: ilustrações **geradas por IA** para este blog.
-- `capa-*.jpg`: capas dos produtos do próprio autor, geradas por IA — registros de geração preservados em `~/workspace/capas-produtos/` (arquivos `media-generation-*.json`) e nas pastas de cada produto. Capas atuais (17):
+- `capa-*.jpg`: capas dos produtos do próprio autor, geradas por IA — registros de geração preservados em `~/workspace/capas-produtos/` (arquivos `media-generation-*.json`) e nas pastas de cada produto. Capas atuais (18):
   - `capa-agentes-ia-na-pratica.jpg` — Agentes de IA na Prática
   - `capa-curriculo-linkedin-ti.jpg` — Currículo e LinkedIn para Profissionais de TI
   - `capa-disciplina-e-fe.jpg` — Disciplina e Fé
   - `capa-fe-em-movimento.jpg` — Fé em Movimento
   - `capa-html-na-pratica.jpg` — HTML na Prática
   - `capa-informatica-sem-medo.jpg` — Informática sem Medo
+  - `capa-kit-5s.jpg` — Kit Prático de Implantação e Auditoria 5S (idêntica à capa do produto em `~/workspace/user/files/kit-5s/capa-pt.jpg`; registrada nesta auditoria em 2026-12-23)
   - `capa-kit-pc-lento.jpg` — Kit Prático: Diagnóstico e Otimização de PC e Notebook Lento
   - `capa-kit-planilhas-ti.jpg` — Kit de Planilhas de Suporte de TI
   - `capa-kit-sites-prontos.jpg` — Kit Sites Prontos para Pequenos Negócios
@@ -31,5 +32,6 @@ Os 10 artigos do blog são **textos originais**, escritos a partir do material d
 - `selo-fatec.jpg`: selo de desempenho criado pelo autor para a página de transparência da FATEC.
 - `servicos-formatacao.jpg`: imagem dos Serviços de TI do autor.
 - `artigo21.jpg`: capa tipográfica composta pelo autor (identidade visual do blog, sem imagem de terceiros), criada em 2026-12-23 para substituir a imagem de serviços que havia sido reaproveitada na publicação do artigo 21.
+- `artigo22.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-24 (escudo protegendo dados pessoais, biometria e chatbot, com pai e filho em tablet).
 
 Nenhuma imagem de terceiro é usada neste blog.
