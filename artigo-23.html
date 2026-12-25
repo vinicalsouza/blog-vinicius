@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQSJFX4TKT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-WQSJFX4TKT");
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="BC confirmou exposição de dados de 471.843 chaves Pix da Neon. Veja o que foi exposto, o que não foi e o checklist para não cair no golpe do aviso falso." />
+    <meta property="og:title" content="471.843 chaves Pix expostas: o que o BC confirmou, o que não vazou e como não cair no golpe que vem depois" />
+    <meta property="og:description" content="Comunicado do Banco Central de 22 de dezembro: dados cadastrais ligados a 471.843 chaves Pix da Neon foram acessados sem autorização entre agosto e novembro. Senhas e saldos ficaram de fora — o perigo agora é a mensagem falsa de aviso." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://vinicalsouza.github.io/blog-vinicius/artigo-23.html" />
+    <link rel="canonical" href="https://vinicalsouza.github.io/blog-vinicius/artigo-23.html" />
+    <meta property="og:image" content="https://vinicalsouza.github.io/blog-vinicius/assets/artigo23.jpg" />
+    <link rel="icon" href="data:," />
+    <title>471.843 chaves Pix expostas: o que o BC confirmou e como não cair no golpe — Blog Forja Tech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="progress"></div>
+    <header>
+      <div class="wrap">
+        <nav class="nav" aria-label="Navegação principal">
+          <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+          <button class="menu-btn" aria-label="Abrir menu">☰</button>
+          <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#artigos">Artigos</a></li>
+            <li><a href="index.html#pilares">Pilares</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="servicos-ti.html">Serviços</a></li>
+            <li><a href="index.html#sobre">Sobre o autor</a></li>
+            <li><a href="index.html#receber">Receber conteúdo</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="article-hero">
+        <div class="wrap">
+          <span class="eyebrow">Cibersegurança · Suporte de TI na prática</span>
+          <h1>471.843 chaves Pix expostas: o que o BC confirmou, o que não vazou e como não cair no golpe que vem depois</h1>
+          <div class="article-meta">
+            <span>Por Vinícius Almendanha de Souza</span>
+            <span>25 de dezembro de 2026</span>
+            <span>6 min de leitura</span>
+          </div>
+          <p class="ouvir-wrap"><button type="button" class="btn btn-ouvir" aria-pressed="false">🔊 Ouvir este artigo</button></p>
+          <div class="audio-wrap">
+            <p class="audio-label">🎧 Ouça o artigo em áudio, com voz natural:</p>
+            <audio controls preload="none" src="assets/artigo-23.mp3">Seu navegador não suporta áudio. <a href="assets/artigo-23.mp3">Baixe o arquivo MP3</a>.</audio>
+          </div>
+          <img src="assets/artigo23.jpg" alt="Capa do artigo: celular com ícone de chave de pagamento instantâneo protegido por um escudo, que bloqueia uma ligação e uma mensagem suspeitas" />
+        </div>
+      </div>
+
+      <article class="article-body">
+        <p>Na semana do Natal, quando o Pix gira no volume mais alto do ano, o <strong>Banco Central (BC)</strong> comunicou um novo incidente de segurança com chaves Pix. Na <strong>noite de terça-feira, 22 de dezembro</strong>, o BC informou que dados pessoais ligados a <strong>471.843 chaves Pix</strong> de clientes da <strong>Neon Pagamentos</strong> foram acessados sem autorização. Para quem, como eu, trabalha há mais de 10 anos com suporte de TI, infraestrutura e redes — e hoje estuda Sistemas para Internet na FATEC São Roque —, a leitura correta do caso tem duas partes: o que de fato foi exposto (e o que não foi) e o risco que nasce depois da notícia, que é o golpe usando o próprio incidente como isca.</p>
+
+        <h2>O que aconteceu: acesso indevido entre agosto e novembro</h2>
+        <p>Segundo o comunicado do BC, as informações foram acessadas sem autorização entre <strong>1º de agosto e 27 de novembro de 2026</strong>, por causa de <strong>falhas pontuais nos sistemas da instituição</strong>. O BC afirmou que adotou as providências para apurar o caso em detalhe e que aplicará as <strong>sanções previstas na regulamentação</strong>. Segundo a Agência Brasil, este é o <strong>sétimo incidente com dados de chaves Pix em 2026</strong> e o <strong>27º desde o lançamento do sistema de pagamentos instantâneos, em novembro de 2020</strong>. Em todos esses incidentes registrados até agora, foram expostas informações cadastrais — sem exposição de senhas ou de saldos bancários.</p>
+
+        <h2>O que foi exposto — e o que NÃO foi</h2>
+        <p>De acordo com o BC, os dados acessados são, em geral, informações básicas de cadastro: <strong>nome completo do usuário, CPF, instituição financeira de relacionamento, número da agência, número e tipo da conta, estatísticas de fraude do usuário e a própria chave Pix</strong>. O ponto que acalma — e que precisa ficar claro — é o outro lado da lista: <strong>senhas, saldos, extratos e informações de movimentações financeiras não foram expostos</strong>, porque são dados protegidos por sigilo bancário. Nas palavras do próprio BC, os dados obtidos <strong>não permitem movimentar recursos nem acessar as contas</strong>. Ou seja: ninguém esvazia a sua conta só com o que saiu neste incidente.</p>
+
+        <h2>A Neon contesta a palavra “vazamento”</h2>
+        <p>Em nota enviada à imprensa, a Neon afirmou ter identificado um <strong>“padrão incomum de consultas a chaves Pix”</strong>, mas contestou a caracterização do caso como vazamento: “Não identificamos vazamento de dados ou exposição de dados sensíveis ou protegidos por sigilo bancário, como senhas, saldos, extratos ou informações de movimentações financeiras”, declarou a instituição. As duas versões concordam no essencial para o cliente — nenhum dado de sigilo bancário foi exposto — e divergem na descrição do acesso indevido, que o BC atribui a falhas pontuais nos sistemas da instituição. A apuração e as eventuais sanções ficam com o regulador.</p>
+
+        <blockquote>Dado cadastral exposto não movimenta dinheiro sozinho. O que movimenta é a conversa do golpista que usa nome, CPF e número da conta para parecer funcionário do banco. O incidente termina no sistema; o golpe tenta continuar no seu telefone.</blockquote>
+
+        <h2>O risco real agora: o golpe do aviso falso</h2>
+        <p>É aqui que o caso vira assunto de suporte prático. Nome, CPF e dados da conta nas mãos erradas servem para montar uma abordagem convincente: o criminoso liga ou manda mensagem se passando pela instituição, cita os seus dados verdadeiros para ganhar confiança e tenta fazer você “confirmar” uma senha, instalar um aplicativo ou fazer um Pix de “estorno”. O antídoto foi dado pelo próprio BC no comunicado: as pessoas afetadas serão avisadas <strong>exclusivamente pelo aplicativo ou pelo internet banking da instituição de relacionamento</strong>. Qualquer comunicação sobre o incidente por <strong>WhatsApp, ligação, SMS ou e-mail deve ser desconsiderada</strong>. Nem o BC nem os bancos usam esses canais para tratar do assunto.</p>
+
+        <h2>Na prática: como aplicar isso hoje</h2>
+        <p>O checklist que eu passo em todo atendimento de segurança vale inteiro aqui: <strong>1)</strong> chegou mensagem ou ligação sobre “vazamento do Pix”? Ignore o contato, feche a conversa e abra você mesmo o aplicativo oficial do seu banco, digitando o endereço ou usando o app já instalado — nunca pelo link que chegou; <strong>2)</strong> dentro do app, procure o aviso oficial do incidente e confira suas chaves Pix cadastradas, apagando qualquer chave que você não reconheça ou não use mais; <strong>3)</strong> ative a verificação em duas etapas onde ela existir e nunca informe senha, código ou token fora do aplicativo oficial — funcionário de banco não pede isso por telefone; <strong>4)</strong> avise quem você conhece que foi cliente da instituição: é justamente quem viu a notícia pela metade que cai no aviso falso. E para transformar segurança e manutenção em rotina — e não em susto quando sai uma notícia dessas —, eu organizei o <a href="kit-pc-lento.html?utm_source=blog&amp;utm_medium=organico&amp;utm_campaign=artigo-23-pix-neon">Kit Prático de Diagnóstico e Otimização de PC e Notebook Lento</a>, com guias e checklists do suporte real, incluindo a revisão de atualizações e de segurança do computador. Até 26/12, ele está com 20% OFF com o cupom <strong>NATAL20</strong> — de R$ 24,90 por <strong>R$ 19,92</strong>.</p>
+        <p>📚 Fonte: Banco Central do Brasil — comunicado de incidente de segurança com dados de chaves Pix da Neon Pagamentos (22 de dezembro de 2026), com a contagem de incidentes da Agência Brasil, conforme reportagem do Tecnoblog, “Neon sofre vazamento de dados de 471 mil chaves Pix” (publicado em 23 de dezembro de 2026, atualizado em 23 de dezembro de 2026), consultado em 25 de dezembro de 2026: <a href="https://tecnoblog.net/noticias/neon-sofre-vazamento-de-dados-de-471-mil-chaves-pix/" target="_blank" rel="noopener">reportagem do Tecnoblog sobre o comunicado do Banco Central</a></p>
+      </article>
+
+      <div class="cta-box">
+        <div class="cta-inner">
+          <h3>Segurança vira rotina, não susto</h3>
+          <p>O <strong>Kit Prático de Diagnóstico e Otimização de PC e Notebook Lento</strong> reúne guias e checklists do suporte real — atualizações, segurança, desempenho e manutenção — para você cuidar do seu computador com método. Preço real: <strong>R$ 24,90</strong> — até 26/12, <strong>R$ 19,92</strong> com o cupom <strong>NATAL20</strong>.</p>
+          <a class="btn" href="https://pay.hotmart.com/T108881997T?utm_source=blog&amp;utm_medium=artigo&amp;utm_campaign=caca_caixa" target="_blank" rel="noopener">Quero o Kit PC Lento — R$ 19,92 com NATAL20</a>
+          <p class="cta-contact">Já é cliente? <a href="https://docs.google.com/forms/d/e/1FAIpQLSc9dkcPNC_MmEghwBLlDldL6R5odMhf77xBd8hRZWYqQ2xjRA/viewform" target="_blank" rel="noopener">Avalie um produto e ajude a melhorar as próximas edições</a></p>
+          <p class="cta-contact">Prefere falar antes? <a href="mailto:vinicalmendanha@gmail.com">Escrever por e-mail</a></p>
+        </div>
+        <a class="back-link" href="index.html#artigos">← Voltar para os artigos</a>
+      </div>
+
+      <div class="related">
+        <h2>Continue lendo</h2>
+        <div class="articles">
+          <a class="post-card" href="artigo-16.html">
+            <img src="assets/artigo16.jpg" alt="Escudo luminoso com lupa examinando linhas de código, com falhas sendo encontradas e corrigidas e um navegador protegido ao fundo" />
+            <div class="post-body">
+              <div class="post-meta">Cibersegurança · 6 min</div>
+              <h3>Gemini Titanium: a IA do Google feita só para caçar falhas de segurança</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+          <a class="post-card" href="artigo-22.html">
+            <img src="assets/artigo22.jpg" alt="Capa do artigo: escudo luminoso protegendo ícones de dados pessoais, biometria e um chatbot de IA, com pai e filho usando um tablet ao lado" />
+            <div class="post-body">
+              <div class="post-meta">Tecnologia no Brasil · Proteção de dados e IA · 6 min</div>
+              <h3>ANPD define 21 prioridades para 2027 e 2028: IA generativa, reconhecimento facial e crianças no centro</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+            <p>Tecnologia todo dia: história, IA, lançamentos e dicas práticas de TI — fatos verificados, com fonte e sem enrolação.</p>
+          </div>
+          <ul class="footer-links">
+            <li><a href="artigo-1.html">Mentalidade</a></li>
+            <li><a href="artigo-2.html">Dias difíceis</a></li>
+            <li><a href="artigo-3.html">Ritual diário</a></li>
+            <li><a href="artigo-4.html">Primeiro site do mundo</a></li>
+            <li><a href="artigo-5.html">Gemini 4 Live</a></li>
+            <li><a href="artigo-6.html">Auto Browse no AI Plus</a></li>
+            <li><a href="artigo-7.html">Patch Tuesday de dezembro</a></li>
+            <li><a href="artigo-8.html">ia-Marcas do INPI</a></li>
+            <li><a href="artigo-9.html">Roaming de IoT até 2030</a></li>
+            <li><a href="artigo-10.html">GPT-6.3 Astra</a></li>
+            <li><a href="artigo-11.html">Painel do PERT da Anatel</a></li>
+            <li><a href="artigo-12.html">Instituto Nacional de IA (INIA)</a></li>
+            <li><a href="artigo-13.html">Falha no Narrador do Windows</a></li>
+            <li><a href="artigo-14.html">IA que não escreve, decide</a></li>
+            <li><a href="artigo-15.html">IA saiu da tela: padrão MHS</a></li>
+            <li><a href="artigo-16.html">Gemini Titanium: IA caçadora de falhas</a></li>
+            <li><a href="artigo-17.html">Supercomputador do Rio para IA</a></li>
+            <li><a href="artigo-18.html">SpaceX lança satélites da Amazon Leo</a></li>
+            <li><a href="artigo-19.html">Marco legal da IA em votação</a></li>
+            <li><a href="artigo-20.html">5G é 1 em cada 4 acessos no Brasil</a></li>
+            <li><a href="artigo-21.html">Anúncios irregulares e homologação Anatel</a></li>
+            <li><a href="artigo-22.html">Agenda da ANPD 2027-2028 e IA generativa</a></li>
+            <li><a href="artigo-23.html">471.843 chaves Pix expostas e o golpe do aviso</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+          </ul>
+        </div>
+        <p class="copyright">© 2026 Blog Forja Tech · Vinícius Almendanha de Souza · São Roque-SP</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
