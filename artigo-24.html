@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQSJFX4TKT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-WQSJFX4TKT");
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Benchmark MultiVerse, do Google DeepMind: o melhor agente de IA concluiu 70% das tarefas entre apps — e quem não pergunta ao usuário acerta só 4,7%. Veja os números e o que fazer." />
+    <meta property="og:title" content="O melhor agente de IA ainda falha em 3 de cada 10 tarefas: o que o benchmark MultiVerse revelou" />
+    <meta property="og:description" content="Google DeepMind, UCL, Universidade de Tel Aviv e MLCommons testaram 12 modelos em 796 tarefas espalhadas por 35 serviços simulados. O teto foi 70% — e o erro mais comum não é técnico: é o agente chutar em vez de perguntar." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://vinicalsouza.github.io/blog-vinicius/artigo-24.html" />
+    <link rel="canonical" href="https://vinicalsouza.github.io/blog-vinicius/artigo-24.html" />
+    <meta property="og:image" content="https://vinicalsouza.github.io/blog-vinicius/assets/artigo24.jpg" />
+    <link rel="icon" href="data:," />
+    <title>Agentes de IA falham em 3 de cada 10 tarefas, diz benchmark do DeepMind — Blog Forja Tech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="progress"></div>
+    <header>
+      <div class="wrap">
+        <nav class="nav" aria-label="Navegação principal">
+          <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+          <button class="menu-btn" aria-label="Abrir menu">☰</button>
+          <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#artigos">Artigos</a></li>
+            <li><a href="index.html#pilares">Pilares</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="servicos-ti.html">Serviços</a></li>
+            <li><a href="index.html#sobre">Sobre o autor</a></li>
+            <li><a href="index.html#receber">Receber conteúdo</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="article-hero">
+        <div class="wrap">
+          <span class="eyebrow">Notícias de IA · Agentes de IA</span>
+          <h1>O melhor agente de IA ainda falha em 3 de cada 10 tarefas: o que o benchmark MultiVerse revelou</h1>
+          <div class="article-meta">
+            <span>Por Vinícius Almendanha de Souza</span>
+            <span>26 de dezembro de 2026</span>
+            <span>6 min de leitura</span>
+          </div>
+          <p class="ouvir-wrap"><button type="button" class="btn btn-ouvir" aria-pressed="false">🔊 Ouvir este artigo</button></p>
+          <div class="audio-wrap">
+            <p class="audio-label">🎧 Ouça o artigo em áudio, com voz natural:</p>
+            <audio controls preload="none" src="assets/artigo-24.mp3">Seu navegador não suporta áudio. <a href="assets/artigo-24.mp3">Baixe o arquivo MP3</a>.</audio>
+          </div>
+          <img src="assets/artigo24.jpg" alt="Capa do artigo: robô assistente de inteligência artificial diante de várias janelas de aplicativos, parando para perguntar ao usuário em vez de adivinhar a informação que falta" />
+        </div>
+      </div>
+
+      <article class="article-body">
+        <p>Agente de IA é o programa que não só conversa: ele abre o e-mail, mexe no calendário, usa outras ferramentas e executa a tarefa até o fim. A pergunta que faltava responder com números é simples: dá para confiar e deixar ele trabalhar sozinho? Um benchmark chamado <strong>MultiVerse</strong>, liderado pelo <strong>Google DeepMind</strong> com pesquisadores do Google, da <strong>University College London (UCL)</strong>, da <strong>Universidade de Tel Aviv</strong> e da <strong>MLCommons</strong>, mediu exatamente isso — e o resultado, que ganhou ampla cobertura nesta semana, é um banho de água fria no hype: <strong>o melhor agente avaliado concluiu 70% das tarefas</strong>. Para quem, como eu, trabalha há mais de 10 anos com suporte de TI, infraestrutura e redes — e hoje estuda Sistemas para Internet na FATEC São Roque —, o detalhe mais valioso não é o teto: é o motivo da maioria das falhas.</p>
+
+        <h2>Como foi o teste: 796 tarefas em 35 serviços simulados</h2>
+        <p>O MultiVerse coloca os agentes dentro de um ambiente controlado que simula <strong>35 serviços do dia a dia</strong> — réplicas de ferramentas como Gmail, Google Calendar, Slack, WhatsApp, Salesforce, Stripe e GitHub —, com <strong>809 ferramentas</strong> disponíveis para uso. Foram <strong>796 tarefas</strong> no total: 396 públicas, para validação, e 400 em um conjunto de teste escondido, mantido pela MLCommons justamente para que as respostas não vazem para o treinamento dos modelos. A equipe avaliou <strong>12 modelos</strong> — nove proprietários e três de pesos abertos — em <strong>71.280 tentativas pontuadas</strong>, realizadas entre agosto e setembro de 2026. O estudo foi publicado no arXiv em <strong>27 de novembro de 2026</strong> e voltou ao centro das atenções com a cobertura do The Decoder em 25 de dezembro.</p>
+
+        <h2>Os números: teto de 70% e média abaixo da metade</h2>
+        <p>O primeiro lugar ficou com o <strong>GPT-6 Astra</strong>, com <strong>70,0% de sucesso</strong>. Entre os modelos de pesos abertos, o melhor foi o <strong>Kimi K3, com 52,4%</strong>. Olhando o conjunto inteiro, o quadro é mais duro: a <strong>média de sucesso de todas as tentativas foi de 49,2%</strong>, e apenas <strong>32,9% das tarefas foram resolvidas nas três execuções</strong> — ou seja, mesmo quando o agente acerta uma vez, repetir o acerto não é garantido. Em resumo: no melhor cenário medido, <strong>3 de cada 10 tarefas do dia a dia, espalhadas por vários aplicativos, ficam pelo caminho</strong>.</p>
+
+        <h2>O erro campeão: chutar em vez de perguntar</h2>
+        <p>A parte mais reveladora do estudo está nas tarefas em que falta uma informação que não está em nenhum aplicativo conectado — ela só existe na cabeça do usuário. O exemplo do próprio estudo: o agente precisa enviar um e-mail remarcando um jantar, mas o novo horário não está nem na caixa de entrada nem no calendário. O comportamento correto é perguntar. Pois em <strong>29,5% dessas tentativas, o agente encerrou a tarefa sem perguntar nada</strong> — chutou a partir de um e-mail antigo ou do horário habitual de um evento recorrente, o que o benchmark conta como falha. E o contraste é brutal: quando o agente não pergunta, a taxa de sucesso desaba para <strong>4,7%</strong>; quando ele pergunta, sobe para cerca de <strong>50,5%</strong>. Não é falta de ferramenta nem de raciocínio: é falta de humildade operacional.</p>
+
+        <blockquote>Quem atende suporte reconhece esse erro na hora: é o técnico que mexe sem confirmar o sintoma. No suporte humano, a gente aprende cedo que perguntar antes de executar não é fraqueza — é o que separa o serviço certo do retrabalho. O MultiVerse mostrou que, com agente de IA, vale a mesma regra.</blockquote>
+
+        <h2>O que isso muda para quem usa (ou quer usar) agentes no trabalho</h2>
+        <p>A leitura prática é direta. Primeiro: agente de IA hoje é <strong>assistente supervisionado, não funcionário autônomo</strong> — ele rende muito em tarefas repetitivas e bem delimitadas, mas alguém precisa conferir o resultado, principalmente quando a tarefa atravessa vários sistemas. Segundo: na hora de montar ou escolher um agente, <strong>exija que ele pare e pergunte</strong> quando faltar um dado, em vez de completar a lacuna com um chute plausível — é exatamente esse comportamento que separa 4,7% de 50,5% de sucesso. Terceiro: desconfie de promessa de automação total sem revisão humana; os números do benchmark mais completo já feito sobre o tema dizem que nem o melhor modelo sustenta isso ainda. Os próprios autores lembram os limites do estudo: os serviços são simulados, com um usuário simulado, e os testes rodaram entre agosto e setembro de 2026 — modelos mais novos não entraram na medição.</p>
+
+        <h2>Na prática: como aplicar isso hoje</h2>
+        <p>Quer usar agentes sem cair no chute? Monte o seu fluxo assim: <strong>1)</strong> comece por tarefas de baixo risco e fácil conferência (organizar, rascunhar, buscar e resumir), nunca por enviar, pagar ou apagar; <strong>2)</strong> escreva na instrução do agente, com todas as letras: “se faltar uma informação, pare e me pergunte antes de continuar”; <strong>3)</strong> confira o resultado das primeiras execuções uma a uma, como quem confere o trabalho de um estagiário novo — a confiança se constrói por amostragem, não por promessa; <strong>4)</strong> mantenha um humano como aprovador final em tudo que sai da sua máquina para o mundo. É esse uso com método — agente como ferramenta, com limite e revisão — que eu ensino no <a href="agentes-ia-na-pratica.html?utm_source=blog&amp;utm_medium=organico&amp;utm_campaign=artigo-24-multiverse">Agentes de IA na Prática</a>, ebook de 41 páginas com audiobook, feito para o trabalho real, sem hype e sem promessa milagrosa. Só hoje, 26/12, ele está com 20% OFF com o cupom <strong>NATAL20</strong> — de R$ 47,00 por <strong>R$ 37,60</strong>; depois de hoje, o cupom sai do ar e o preço volta a R$ 47,00.</p>
+        <p>📚 Fonte: estudo MultiVerse (Google DeepMind, Google, UCL, Universidade de Tel Aviv e MLCommons), publicado no arXiv em 27 de novembro de 2026, conforme a cobertura do The Decoder de 25 de dezembro de 2026 e as análises do TechMeasured, “DeepMind's MultiVerse benchmark: the best AI agent finishes 70% of cross-app tasks” (dezembro de 2026), e do ChipDispatch, “AI Agents Hit 70% Ceiling on DeepMind's MultiVerse Benchmark” (dezembro de 2026), consultados em 26 de dezembro de 2026: <a href="https://techmeasured.com/ai/deepmind-multiverse-agents-35-apps-best-70-percent-skip-asking-what-it-shows" target="_blank" rel="noopener">análise do TechMeasured sobre o benchmark MultiVerse</a> e <a href="https://chipdispatch.com/articles/70-success-ceiling-for-ai-agents-on-deepmind-s-multiverse-test" target="_blank" rel="noopener">análise do ChipDispatch sobre o teto de 70%</a></p>
+      </article>
+
+      <div class="cta-box">
+        <div class="cta-inner">
+          <h3>Agente de IA com método, não com chute</h3>
+          <p>O <strong>Agentes de IA na Prática</strong> (ebook de 41 páginas + audiobook) mostra como usar agentes no trabalho real — com instrução certa, limite claro e revisão humana. Preço real: <strong>R$ 47,00</strong> — só hoje, 26/12, <strong>R$ 37,60</strong> com o cupom <strong>NATAL20</strong>.</p>
+          <a class="btn" href="https://pay.hotmart.com/X108871101T?utm_source=blog&amp;utm_medium=artigo&amp;utm_campaign=caca_caixa" target="_blank" rel="noopener">Quero o Agentes de IA na Prática — R$ 37,60 com NATAL20</a>
+          <p class="cta-contact">Já é cliente? <a href="https://docs.google.com/forms/d/e/1FAIpQLSc9dkcPNC_MmEghwBLlDldL6R5odMhf77xBd8hRZWYqQ2xjRA/viewform" target="_blank" rel="noopener">Avalie um produto e ajude a melhorar as próximas edições</a></p>
+          <p class="cta-contact">Prefere falar antes? <a href="mailto:vinicalmendanha@gmail.com">Escrever por e-mail</a></p>
+        </div>
+        <a class="back-link" href="index.html#artigos">← Voltar para os artigos</a>
+      </div>
+
+      <div class="related">
+        <h2>Continue lendo</h2>
+        <div class="articles">
+          <a class="post-card" href="artigo-14.html">
+            <img src="assets/artigo14.jpg" alt="Painel de triagem de chamados de suporte com barras de probabilidade e rotas de decisão para diferentes setores" />
+            <div class="post-body">
+              <div class="post-meta">Inteligência artificial · 6 min</div>
+              <h3>IA que não escreve, decide</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+          <a class="post-card" href="artigo-23.html">
+            <img src="assets/artigo23.jpg" alt="Capa do artigo: celular com ícone de chave de pagamento instantâneo protegido por um escudo, que bloqueia uma ligação e uma mensagem suspeitas" />
+            <div class="post-body">
+              <div class="post-meta">Cibersegurança · Suporte de TI na prática · 6 min</div>
+              <h3>471.843 chaves Pix expostas: o que o BC confirmou, o que não vazou e como não cair no golpe que vem depois</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+            <p>Tecnologia todo dia: história, IA, lançamentos e dicas práticas de TI — fatos verificados, com fonte e sem enrolação.</p>
+          </div>
+          <ul class="footer-links">
+            <li><a href="artigo-1.html">Mentalidade</a></li>
+            <li><a href="artigo-2.html">Dias difíceis</a></li>
+            <li><a href="artigo-3.html">Ritual diário</a></li>
+            <li><a href="artigo-4.html">Primeiro site do mundo</a></li>
+            <li><a href="artigo-5.html">Gemini 4 Live</a></li>
+            <li><a href="artigo-6.html">Auto Browse no AI Plus</a></li>
+            <li><a href="artigo-7.html">Patch Tuesday de dezembro</a></li>
+            <li><a href="artigo-8.html">ia-Marcas do INPI</a></li>
+            <li><a href="artigo-9.html">Roaming de IoT até 2030</a></li>
+            <li><a href="artigo-10.html">GPT-6.3 Astra</a></li>
+            <li><a href="artigo-11.html">Painel do PERT da Anatel</a></li>
+            <li><a href="artigo-12.html">Instituto Nacional de IA (INIA)</a></li>
+            <li><a href="artigo-13.html">Falha no Narrador do Windows</a></li>
+            <li><a href="artigo-14.html">IA que não escreve, decide</a></li>
+            <li><a href="artigo-15.html">IA saiu da tela: padrão MHS</a></li>
+            <li><a href="artigo-16.html">Gemini Titanium: IA caçadora de falhas</a></li>
+            <li><a href="artigo-17.html">Supercomputador do Rio para IA</a></li>
+            <li><a href="artigo-18.html">SpaceX lança satélites da Amazon Leo</a></li>
+            <li><a href="artigo-19.html">Marco legal da IA em votação</a></li>
+            <li><a href="artigo-20.html">5G é 1 em cada 4 acessos no Brasil</a></li>
+            <li><a href="artigo-21.html">Anúncios irregulares e homologação Anatel</a></li>
+            <li><a href="artigo-22.html">Agenda da ANPD 2027-2028 e IA generativa</a></li>
+            <li><a href="artigo-23.html">471.843 chaves Pix expostas e o golpe do aviso</a></li>
+            <li><a href="artigo-24.html">Agentes de IA falham em 3 de cada 10 tarefas</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+          </ul>
+        </div>
+        <p class="copyright">© 2026 Blog Forja Tech · Vinícius Almendanha de Souza · São Roque-SP</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
