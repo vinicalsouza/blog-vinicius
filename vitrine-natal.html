@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta
       name="description"
-      content="Operação 2027 no Azul & TI na Prática — vitrine relâmpago de Natal da Forja Tech: 5 produtos digitais práticos com 20% OFF usando o cupom NATAL20 até 26/12/2026. Kit PC Lento, Planilha Uber, Currículo TI, HTML na Prática e Agentes de IA na Prática."
+      content="Operação 2027 no Azul & TI na Prática — vitrine da Forja Tech com 5 produtos digitais práticos pelos preços normais: Kit PC Lento, Planilha Uber, Currículo TI, HTML na Prática e Agentes de IA na Prática."
     />
-    <title>Operação 2027 no Azul &amp; TI na Prática — Oferta Relâmpago de Natal · Forja Tech</title>
+    <title>Operação 2027 no Azul &amp; TI na Prática — Vitrine de Produtos · Forja Tech</title>
     <link rel="icon" href="data:," />
     <style>
       :root {
@@ -61,30 +61,6 @@
       .skip-link:focus { left: 8px; top: 8px; }
       .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 
-      /* Barra de escassez */
-      .scarcity {
-        background: var(--accent-strong);
-        color: #ffffff;
-        text-align: center;
-        padding: 12px 16px;
-        font-size: 0.98rem;
-      }
-      @media (prefers-color-scheme: dark) {
-        .scarcity { background: #0d1a10; color: #f1eee4; border-bottom: 2px solid var(--accent); }
-      }
-      .scarcity strong { letter-spacing: 0.02em; }
-      .countdown {
-        display: inline-flex; gap: 8px; flex-wrap: wrap; justify-content: center;
-        margin: 8px 0 2px; font-variant-numeric: tabular-nums;
-      }
-      .countdown .unit {
-        background: rgba(255, 255, 255, 0.14);
-        border: 1px solid rgba(255, 255, 255, 0.35);
-        border-radius: 10px; padding: 4px 10px; min-width: 68px;
-      }
-      .countdown .num { display: block; font-size: 1.35rem; font-weight: 700; line-height: 1.1; }
-      .countdown .lbl { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; }
-
       header.site { padding: 18px 0 4px; }
       .logo { font-family: "Fraunces", Georgia, serif; font-size: 1.3rem; font-weight: 700; text-decoration: none; }
       .logo span { color: var(--accent); }
@@ -98,36 +74,13 @@
       .hero h1 mark { background: none; color: var(--accent); }
       .lead { color: var(--ink-soft); font-size: 1.07rem; max-width: 680px; margin: 0 auto; }
 
-      /* Cupom */
-      .coupon {
+      .campaign-note {
         margin: 26px auto 6px; max-width: 560px;
-        background: var(--surface); border: 2px dashed var(--gold); border-radius: 16px;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
         padding: 18px 20px; text-align: center; box-shadow: var(--shadow);
       }
-      .coupon p { margin: 0 0 6px; color: var(--ink-soft); font-size: 0.95rem; }
-      .coupon-code {
-        font-size: 1.7rem; font-weight: 800; letter-spacing: 0.14em; color: var(--ink);
-        display: block; margin: 2px 0 12px;
-      }
-      .btn {
-        display: inline-block; background: var(--accent); color: var(--accent-ink);
-        font-weight: 700; text-decoration: none; padding: 13px 26px; border-radius: 999px;
-        border: none; cursor: pointer; font-size: 1rem; font-family: inherit;
-        transition: transform 0.15s ease, box-shadow 0.15s ease;
-      }
-      .btn:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
-      .btn-gold { background: var(--gold); color: #ffffff; }
-      .share-line { margin: 14px 0 0; }
-      .btn-share {
-        display: inline-block; background: transparent; color: var(--ink-soft);
-        border: 1.5px solid var(--ink-soft); font-weight: 600; text-decoration: none;
-        padding: 8px 18px; border-radius: 999px; font-size: 0.88rem;
-        transition: transform 0.15s ease, box-shadow 0.15s ease;
-      }
-      .btn-share:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
-      @media (prefers-color-scheme: dark) { .btn-gold { color: #1a1206; } }
-      .copy-feedback { display: block; min-height: 1.4em; margin-top: 8px; font-weight: 600; color: var(--accent); }
-      @media (prefers-color-scheme: dark) { .copy-feedback { color: var(--accent); } }
+      .campaign-note p { margin: 0 0 12px; color: var(--ink-soft); font-size: 0.98rem; }
+      .campaign-note p:last-child { margin-bottom: 0; }
 
       /* Cards */
       .grid {
@@ -146,9 +99,7 @@
       .card h3 { margin: 0 0 8px; font-size: 1.35rem; }
       .card p { color: var(--ink-soft); margin: 0 0 16px; font-size: 0.98rem; }
       .price { margin: auto 0 14px; }
-      .price .old { color: var(--ink-soft); text-decoration: line-through; font-size: 1rem; margin-right: 8px; }
       .price .now { color: var(--accent); font-size: 1.7rem; font-weight: 800; }
-      .price .off { display: block; font-size: 0.85rem; font-weight: 700; color: var(--gold); }
       .card .btn { text-align: center; }
 
       .how { padding: 26px 0 6px; }
@@ -189,17 +140,6 @@
   <body>
     <a class="skip-link" href="#produtos">Pular para os produtos</a>
 
-    <div class="scarcity" role="region" aria-label="Prazo da oferta">
-      <strong>🎄 Oferta relâmpago de Natal — 20% OFF com o cupom NATAL20 só até 26/12/2026, às 23:59.</strong>
-      <div class="countdown" role="timer" aria-label="Tempo restante para o fim da oferta">
-        <span class="unit"><span class="num" id="cd-d">--</span><span class="lbl">dias</span></span>
-        <span class="unit"><span class="num" id="cd-h">--</span><span class="lbl">horas</span></span>
-        <span class="unit"><span class="num" id="cd-m">--</span><span class="lbl">min</span></span>
-        <span class="unit"><span class="num" id="cd-s">--</span><span class="lbl">seg</span></span>
-      </div>
-      <div id="cd-msg">Depois disso, o cupom sai do ar e os preços voltam ao normal.</div>
-    </div>
-
     <header class="site">
       <div class="wrap">
         <a class="logo" href="https://vinicalsouza.github.io/blog-vinicius/">Blog <span>Forja Tech</span></a>
@@ -209,32 +149,24 @@
     <main>
       <section class="hero">
         <div class="wrap">
-          <span class="eyebrow">Forja Tech · Campanha de Natal</span>
+          <span class="eyebrow">Forja Tech · Vitrine de produtos</span>
           <h1>Operação 2027 no Azul <mark>&amp; TI na Prática</mark></h1>
           <p class="lead">
             Cinco produtos digitais práticos, criados por um analista de suporte de TI com mais de
-            10 anos de experiência, para você resolver um problema real ainda em dezembro — e começar
+            10 anos de experiência, para você resolver um problema real e começar
             2027 no azul. Sem fórmula mágica: conteúdo direto, aplicável no mesmo dia.
           </p>
 
-          <div class="coupon">
-            <p>Use este cupom no checkout da Hotmart e pague 20% menos:</p>
-            <span class="coupon-code" id="coupon-code">NATAL20</span>
-            <button class="btn btn-gold" type="button" id="copy-btn" aria-describedby="copy-feedback">
-              📋 Copiar o cupom NATAL20
-            </button>
-            <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
-            <noscript><p>Anote o cupom e digite no campo de cupom do checkout.</p></noscript>
-            <p class="share-line">
-              <a class="btn-share" href="https://wa.me/?text=%F0%9F%8E%84%20Olha%20essa%20oferta%20de%20Natal%20da%20Forja%20Tech%3A%20produtos%20digitais%20de%20TI%20com%2020%25%20OFF%20usando%20o%20cupom%20NATAL20%20at%C3%A9%2026%2F12%20%E2%80%94%20o%20Kit%20PC%20Lento%20sai%20por%20R%24%2019%2C92.%20Vale%20a%20pena%3A%20https%3A%2F%2Fvinicalsouza.github.io%2Fblog-vinicius%2F%3Futm_source%3Dwhatsapp%26utm_medium%3Dshare%26utm_campaign%3Dcaca_caixa" target="_blank" rel="noopener" aria-label="Indicar esta oferta para um amigo no WhatsApp">💬 Indicar pra um amigo no WhatsApp</a>
-            </p>
+          <div class="campaign-note">
+            <p><strong>A campanha de Natal terminou em 26/12/2026</strong> e o cupom NATAL20 não vale mais. Os produtos abaixo seguem disponíveis pelos preços normais — sem cupom.</p>
+            <p><a class="btn" href="produtos.html">Ver a vitrine completa de produtos</a></p>
           </div>
         </div>
       </section>
 
-      <section id="produtos" aria-label="Produtos da campanha">
+      <section id="produtos" aria-label="Produtos da vitrine">
         <div class="wrap">
-          <h2>Os 5 produtos da campanha</h2>
+          <h2>Os 5 produtos desta vitrine</h2>
           <div class="grid">
             <article class="card">
               <span class="tag">Dor nº 1 · PC lento</span>
@@ -245,10 +177,9 @@
                 depender de técnico.
               </p>
               <p class="price">
-                <span class="old">R$ 24,90</span><span class="now">R$ 19,92</span>
-                <span class="off">20% OFF com NATAL20</span>
+                <span class="now">R$ 24,90</span>
               </p>
-              <a class="btn" href="https://pay.hotmart.com/T108881997T?utm_source=hub&amp;utm_medium=natal20&amp;utm_campaign=caca_caixa" aria-label="Comprar o Kit PC Lento por R$ 19,92 com o cupom NATAL20">Quero meu PC rápido →</a>
+              <a class="btn" href="https://pay.hotmart.com/T108881997T?utm_source=hub&amp;utm_medium=vitrine&amp;utm_campaign=caca_caixa" aria-label="Comprar o Kit PC Lento por R$ 24,90">Quero meu PC rápido →</a>
             </article>
 
             <article class="card">
@@ -257,13 +188,12 @@
               <p>
                 Planilha de controle de turnos e lucro real para motoristas de aplicativo:
                 custo por km, reserva e meta semanal. Saiba exatamente quanto sobra de cada
-                turno — inclusive no movimento de Natal e Ano Novo.
+                turno — inclusive no movimento de fim de ano.
               </p>
               <p class="price">
-                <span class="old">R$ 19,90</span><span class="now">R$ 15,92</span>
-                <span class="off">20% OFF com NATAL20</span>
+                <span class="now">R$ 19,90</span>
               </p>
-              <a class="btn" href="https://pay.hotmart.com/X108869645X?utm_source=hub&amp;utm_medium=natal20&amp;utm_campaign=caca_caixa" aria-label="Comprar a Planilha Uber por R$ 15,92 com o cupom NATAL20">Quero saber meu lucro →</a>
+              <a class="btn" href="https://pay.hotmart.com/X108869645X?utm_source=hub&amp;utm_medium=vitrine&amp;utm_campaign=caca_caixa" aria-label="Comprar a Planilha Uber por R$ 19,90">Quero saber meu lucro →</a>
             </article>
 
             <article class="card">
@@ -275,10 +205,9 @@
                 Janeiro é o mês de trocar de emprego: chegue pronto.
               </p>
               <p class="price">
-                <span class="old">R$ 19,90</span><span class="now">R$ 15,92</span>
-                <span class="off">20% OFF com NATAL20</span>
+                <span class="now">R$ 19,90</span>
               </p>
-              <a class="btn" href="https://pay.hotmart.com/P108811892B?utm_source=hub&amp;utm_medium=natal20&amp;utm_campaign=caca_caixa" aria-label="Comprar o Currículo e LinkedIn TI por R$ 15,92 com o cupom NATAL20">Quero turbinar meu currículo →</a>
+              <a class="btn" href="https://pay.hotmart.com/P108811892B?utm_source=hub&amp;utm_medium=vitrine&amp;utm_campaign=caca_caixa" aria-label="Comprar o Currículo e LinkedIn TI por R$ 19,90">Quero turbinar meu currículo →</a>
             </article>
 
             <article class="card">
@@ -290,10 +219,9 @@
                 primeiras páginas sem depender de ninguém.
               </p>
               <p class="price">
-                <span class="old">R$ 19,90</span><span class="now">R$ 15,92</span>
-                <span class="off">20% OFF com NATAL20</span>
+                <span class="now">R$ 19,90</span>
               </p>
-              <a class="btn" href="https://pay.hotmart.com/Q108811772T?utm_source=hub&amp;utm_medium=natal20&amp;utm_campaign=caca_caixa" aria-label="Comprar o HTML na Prática por R$ 15,92 com o cupom NATAL20">Quero aprender HTML →</a>
+              <a class="btn" href="https://pay.hotmart.com/Q108811772T?utm_source=hub&amp;utm_medium=vitrine&amp;utm_campaign=caca_caixa" aria-label="Comprar o HTML na Prática por R$ 19,90">Quero aprender HTML →</a>
             </article>
 
             <article class="card">
@@ -305,22 +233,21 @@
                 para trás.
               </p>
               <p class="price">
-                <span class="old">R$ 47,00</span><span class="now">R$ 37,60</span>
-                <span class="off">20% OFF com NATAL20</span>
+                <span class="now">R$ 47,00</span>
               </p>
-              <a class="btn" href="https://pay.hotmart.com/X108871101T?utm_source=hub&amp;utm_medium=natal20&amp;utm_campaign=caca_caixa" aria-label="Comprar o Agentes de IA na Prática por R$ 37,60 com o cupom NATAL20">Quero dominar IA no trabalho →</a>
+              <a class="btn" href="https://pay.hotmart.com/X108871101T?utm_source=hub&amp;utm_medium=vitrine&amp;utm_campaign=caca_caixa" aria-label="Comprar o Agentes de IA na Prática por R$ 47,00">Quero dominar IA no trabalho →</a>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="how" aria-label="Como usar o cupom">
+      <section class="how" aria-label="Como comprar">
         <div class="wrap">
-          <h2>Como aproveitar em 3 passos</h2>
+          <h2>Como comprar em 3 passos</h2>
           <ol>
-            <li>Copie o cupom <strong>NATAL20</strong> no botão dourado acima.</li>
-            <li>Clique em comprar no produto que resolve o seu problema e, no checkout da Hotmart, cole o cupom no campo indicado.</li>
-            <li>Confira o desconto de 20% aplicado e finalize — o acesso chega no seu e-mail.</li>
+            <li>Escolha o produto que resolve o seu problema nos cards acima.</li>
+            <li>Clique em comprar e finalize no checkout da Hotmart, pelo preço normal exibido no card.</li>
+            <li>Após a confirmação do pagamento, o acesso chega no seu e-mail.</li>
           </ol>
         </div>
       </section>
@@ -336,8 +263,8 @@
           </details>
 
           <details>
-            <summary>Onde coloco o cupom NATAL20?</summary>
-            <p>No campo de cupom do checkout da Hotmart, antes de finalizar a compra. Cole <strong>NATAL20</strong>, confira se o desconto de 20% apareceu no valor e só então finalize. O cupom vale até 26/12/2026, às 23:59 — depois disso, os preços voltam ao normal.</p>
+            <summary>A campanha de Natal ainda vale?</summary>
+            <p>Não. A campanha de Natal terminou em 26/12/2026, às 23:59, e o cupom NATAL20 não é mais aceito. Os preços desta página já são os preços normais, sem desconto de campanha.</p>
           </details>
 
           <details>
@@ -358,8 +285,8 @@
           <p>
             Pagamento processado pela Hotmart, com acesso ao produto após a confirmação.
             Conteúdo criado pela Forja Tech (Vinícius Almendanha de Souza, analista de suporte
-            de TI e estudante de Sistemas para Internet na FATEC São Roque). Preços com desconto
-            válidos somente com o cupom NATAL20 até 26/12/2026, às 23:59.
+            de TI e estudante de Sistemas para Internet na FATEC São Roque). Preços exibidos nesta
+            página são os preços normais, sem cupom de campanha.
           </p>
         </div>
       </section>
@@ -367,86 +294,14 @@
 
     <footer>
       <div class="wrap">
-        <p>Blog Forja Tech — tecnologia todo dia, com fonte. · Campanha Operação 2027 no Azul &amp; TI na Prática · Cupom NATAL20 válido até 26/12/2026, 23:59.</p>
+        <p>Blog Forja Tech — tecnologia todo dia, com fonte. · Vitrine Operação 2027 no Azul &amp; TI na Prática.</p>
       </div>
     </footer>
 
-    <div class="sticky-cta" role="region" aria-label="Oferta de Natal — ação rápida">
-      <p class="sticky-txt"><strong>NATAL20 · 20% OFF</strong> até 26/12 · a partir de R$ 15,92</p>
+    <div class="sticky-cta" role="region" aria-label="Vitrine de produtos — ação rápida">
+      <p class="sticky-txt"><strong>Produtos digitais Forja Tech</strong> a partir de R$ 19,90</p>
       <a class="btn" href="#produtos">Ver produtos →</a>
     </div>
 
-    <script>
-      (function () {
-        "use strict";
-
-        /* Contagem regressiva até 26/12/2026 23:59 (horário de Brasília) */
-        var deadline = new Date("2026-12-26T23:59:59-03:00").getTime();
-        var elD = document.getElementById("cd-d");
-        var elH = document.getElementById("cd-h");
-        var elM = document.getElementById("cd-m");
-        var elS = document.getElementById("cd-s");
-        var elMsg = document.getElementById("cd-msg");
-
-        function pad(n) { return (n < 10 ? "0" : "") + n; }
-
-        function tick() {
-          var diff = deadline - Date.now();
-          if (diff <= 0) {
-            elD.textContent = "00"; elH.textContent = "00";
-            elM.textContent = "00"; elS.textContent = "00";
-            elMsg.textContent = "A oferta de Natal terminou. Obrigado por acompanhar a Forja Tech!";
-            return false;
-          }
-          var d = Math.floor(diff / 86400000);
-          var h = Math.floor((diff % 86400000) / 3600000);
-          var m = Math.floor((diff % 3600000) / 60000);
-          var s = Math.floor((diff % 60000) / 1000);
-          elD.textContent = pad(d);
-          elH.textContent = pad(h);
-          elM.textContent = pad(m);
-          elS.textContent = pad(s);
-          return true;
-        }
-
-        if (tick()) { setInterval(tick, 1000); }
-
-        /* Copiar cupom com 1 clique */
-        var btn = document.getElementById("copy-btn");
-        var feedback = document.getElementById("copy-feedback");
-        var code = document.getElementById("coupon-code").textContent.trim();
-
-        function showFeedback(ok) {
-          feedback.textContent = ok
-            ? "✅ Cupom NATAL20 copiado! Cole no checkout da Hotmart."
-            : "Não foi possível copiar automaticamente — anote o cupom: NATAL20";
-        }
-
-        btn.addEventListener("click", function () {
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(code).then(
-              function () { showFeedback(true); },
-              function () { fallbackCopy(); }
-            );
-          } else {
-            fallbackCopy();
-          }
-        });
-
-        function fallbackCopy() {
-          var ta = document.createElement("textarea");
-          ta.value = code;
-          ta.setAttribute("readonly", "");
-          ta.style.position = "absolute";
-          ta.style.left = "-9999px";
-          document.body.appendChild(ta);
-          ta.select();
-          var ok = false;
-          try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
-          document.body.removeChild(ta);
-          showFeedback(ok);
-        }
-      })();
-    </script>
   </body>
 </html>
