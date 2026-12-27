@@ -35,5 +35,6 @@ Os 10 artigos do blog são **textos originais**, escritos a partir do material d
 - `artigo22.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-24 (escudo protegendo dados pessoais, biometria e chatbot, com pai e filho em tablet).
 - `artigo23.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-25 (celular com chave de pagamento instantâneo protegido por escudo, bloqueando ligação e mensagem suspeitas).
 - `artigo24.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-26 (robô assistente de IA diante de janelas de aplicativos, parando para perguntar ao usuário em vez de adivinhar).
+- `artigo25.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-27 (revista científica aberta com referências se desfazendo em pontos de interrogação sob uma lupa, enquanto uma mão confere as fontes verdadeiras).
 
 Nenhuma imagem de terceiro é usada neste blog.
