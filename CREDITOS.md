@@ -37,5 +37,6 @@ Os 10 artigos do blog são **textos originais**, escritos a partir do material d
 - `artigo24.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-26 (robô assistente de IA diante de janelas de aplicativos, parando para perguntar ao usuário em vez de adivinhar).
 - `artigo25.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-27 (revista científica aberta com referências se desfazendo em pontos de interrogação sob uma lupa, enquanto uma mão confere as fontes verdadeiras).
 - `artigo26.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-28 (mapa do Brasil com cabos de fibra óptica luminosos ligando cidades e casas, com roteador doméstico de portas gigabit em primeiro plano).
+- `artigo27.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-29 (notebook exibindo tela de atualização de software com escudo e marcas de conferência, lista de verificação impressa, chave de fenda e headset, com calendário virando para janeiro de 2027 ao fundo).
 
 Nenhuma imagem de terceiro é usada neste blog.

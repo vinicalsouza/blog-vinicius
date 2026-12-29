@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQSJFX4TKT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-WQSJFX4TKT");
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="KB5135566 é a última atualização do Windows 11 de 2026. Veja builds, problemas conhecidos e o checklist de suporte para atualizar sem erro." />
+    <meta property="og:title" content="Última atualização do Windows 11 de 2026: o checklist de suporte para fechar o ano sem erro" />
+    <meta property="og:description" content="A Microsoft liberou em 8 de dezembro a KB5135566 para Windows 11 26H2, 25H2 e 24H2, com builds de cinco dígitos, sem prévia no fim de dezembro e retomada em janeiro de 2027. Veja as correções, os problemas conhecidos — Bluetooth, erro 0x800f081f e CPU em VDI — e o checklist prático de suporte." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://vinicalsouza.github.io/blog-vinicius/artigo-27.html" />
+    <link rel="canonical" href="https://vinicalsouza.github.io/blog-vinicius/artigo-27.html" />
+    <meta property="og:image" content="https://vinicalsouza.github.io/blog-vinicius/assets/artigo27.jpg" />
+    <link rel="icon" href="data:," />
+    <title>Última atualização do Windows 11 de 2026: o checklist de suporte para fechar o ano sem erro — Blog Forja Tech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="progress"></div>
+    <header>
+      <div class="wrap">
+        <nav class="nav" aria-label="Navegação principal">
+          <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+          <button class="menu-btn" aria-label="Abrir menu">☰</button>
+          <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#artigos">Artigos</a></li>
+            <li><a href="index.html#pilares">Pilares</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="servicos-ti.html">Serviços</a></li>
+            <li><a href="index.html#sobre">Sobre o autor</a></li>
+            <li><a href="index.html#receber">Receber conteúdo</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="article-hero">
+        <div class="wrap">
+          <span class="eyebrow">Tutorial prático · Suporte de TI e Windows 11</span>
+          <h1>Última atualização do Windows 11 de 2026: o checklist de suporte para fechar o ano sem erro</h1>
+          <div class="article-meta">
+            <span>Por Vinícius Almendanha de Souza</span>
+            <span>29 de dezembro de 2026</span>
+            <span>6 min de leitura</span>
+          </div>
+          <p class="ouvir-wrap"><button type="button" class="btn btn-ouvir" aria-pressed="false">🔊 Ouvir este artigo</button></p>
+          <div class="audio-wrap">
+            <p class="audio-label">🎧 Ouça o artigo em áudio, com voz natural:</p>
+            <audio controls preload="none" src="assets/artigo-27.mp3">Seu navegador não suporta áudio. <a href="assets/artigo-27.mp3">Baixe o arquivo MP3</a>.</audio>
+          </div>
+          <img src="assets/artigo27.jpg" alt="Capa do artigo: notebook sobre uma mesa limpa exibindo uma tela de atualização de software com escudo e marcas de conferência, ao lado de uma lista de verificação impressa, uma chave de fenda e um headset, com um calendário virando para janeiro de 2027 ao fundo" />
+        </div>
+      </div>
+
+      <article class="article-body">
+        <p>Fechar o ano com o Windows atualizado parece tarefa simples — até a atualização parar em 99%, a chamada por Bluetooth sumir ou o computador voltar lento depois do reinício. A <strong>última atualização de segurança do Windows 11 de 2026</strong> é a <strong>KB5135566</strong>, liberada pela Microsoft em <strong>8 de dezembro de 2026</strong> para as versões <strong>26H2, 25H2 e 24H2</strong>. Ela não é só mais um pacote mensal: traz as revisões de build para <strong>cinco dígitos</strong>, confirma que <strong>não haverá atualização de prévia sem segurança na segunda metade de dezembro</strong> e deixa uma lista de problemas conhecidos que todo suporte precisa conhecer antes de sair clicando. Para quem, como eu, trabalha há mais de 10 anos com suporte de TI, infraestrutura e redes — e hoje estuda Sistemas para Internet na FATEC São Roque —, este é o artigo de recomeço: uma meta pequena e concreta para o ano novo, deixar cada máquina conferida, atualizada e com a saída oficial anotada para cada erro conhecido.</p>
+
+        <h2>O que a Microsoft confirmou nesta atualização</h2>
+        <p>Depois da KB5135566, os builds passam a ser <strong>26300.10248 (26H2), 26200.10248 (25H2) e 26100.10248 (24H2)</strong>. O pacote inclui as correções de segurança mais recentes e o conteúdo da prévia de <strong>19 de novembro de 2026 (KB5132057)</strong>. A Microsoft avisa, na própria página oficial, que, por causa das operações mínimas nos feriados, <strong>não haverá prévia não relacionada à segurança no fim de dezembro</strong> — a manutenção mensal normal volta em <strong>janeiro de 2027</strong>. Outro aviso que passa despercebido: as revisões de build <strong>passaram de 9999 e agora usam cinco dígitos</strong>. O Windows Update em si não muda, mas políticas de conformidade, restrições, filtros, scripts ou ferramentas de terceiros que usem 9999 como teto podem deixar de funcionar como o esperado — em empresa, esse é o primeiro lugar para conferir se um aparelho for marcado como fora de conformidade depois da atualização. Segue também a transição dos <strong>certificados de Inicialização Segura (Secure Boot)</strong>: os dispositivos qualificados continuam recebendo os certificados novos pelo Windows Update nos próximos meses.</p>
+
+        <h2>Correções que interessam a quem dá suporte</h2>
+        <p>Entre as correções listadas pela Microsoft, quatro merecem atenção prática. Primeiro, foi corrigido o problema em que aparelhos com o driver <strong>PxHlpa64.sys na versão 3.1.16 ou anterior</strong> podiam falhar ao iniciar com a segurança baseada em virtualização (VBS) ligada — reiniciando sem parar, travando no logotipo do Windows ou caindo no Reparo Automático. Segundo, conexões de <strong>servidor vinculado do SQL Server</strong> que ficavam abertas depois do fim das consultas, acumulando conexões e degradando o desempenho do servidor, também foram corrigidas. Terceiro, a impressão de documentos com <strong>imagens de altura ou largura zero</strong>, vista ao imprimir pelo Word usando a GDI, volta a funcionar. Quarto, a <strong>tecla Copilot</strong> de novos usuários, que abria as Configurações em vez do Microsoft 365 Copilot, passa a abrir o aplicativo esperado. Há ainda um endurecimento de segurança no <strong>PowerShell remoto restrito (JEA e WDAC)</strong>: algumas sequências que reutilizam a mesma sessão podem falhar com o erro de pipelines aninhados — a orientação oficial é coletar a saída do primeiro comando antes de rodar o próximo, ou usar uma sessão separada.</p>
+
+        <h2>Problemas conhecidos — e a saída oficial de cada um</h2>
+        <p><strong>Chamada viva-voz por Bluetooth falhando:</strong> depois da atualização de segurança de novembro, alguns aparelhos perderam o perfil mãos-livres (HFP) — emparelham, mas não fazem nem recebem chamadas em aplicativos como o Vincular ao Celular; alto-falantes e fones para música não são afetados. A Microsoft afirma que o problema foi resolvido pelas atualizações de <strong>11 de dezembro de 2026 (KB5143899)</strong> e posteriores — ou seja, instalar a atualização mais recente é a correção, sem gambiarra. <strong>Erro 0x800f081f na instalação:</strong> em alguns aparelhos, o pacote baixa, chega a 99% e falha, em especial depois de atualizações de 28 de outubro de 2026 em diante. Segundo a Microsoft, muitos aparelhos iniciam um reparo automático pelo Windows Update; se não acontecer, a saída oficial é <strong>Configurações &gt; Sistema &gt; Recuperação</strong>, em “Corrigir problemas usando o Windows Update”, opção <strong>Reinstalar agora</strong> — que repara sem remover aplicativos, arquivos pessoais ou configurações. <strong>Arquivos do Autodesk Desktop Connector ilegíveis:</strong> arquivos sincronizados maiores podem baixar com partes ilegíveis e o Revit pode acusar corrupção; a mitigação é corporativa, pedida ao suporte da Microsoft para empresas, e a investigação continua. <strong>CPU alta e entrada lenta em VDI:</strong> após a atualização de novembro, alguns ambientes de desktop virtual sem TPM (ou com vTPM de terceiros) mostram svchost.exe consumindo CPU e falhas repetidas do KeyPreGenTask; a conferência oficial começa com <strong>Get-Tpm</strong> em PowerShell elevado — o Windows 11 exige TPM 2.0. Por fim, a <strong>velocidade da CPU no Gerenciador de Tarefas</strong> pode aparecer incorreta em alguns aparelhos: a própria Microsoft diz que é só a leitura na tela, sem efeito no desempenho real, com correção planejada para atualização futura.</p>
+
+        <blockquote>No suporte, atualização boa não é a que instala rápido — é a que instala com conferência antes e depois: versão e build anotados, backup dos arquivos importantes, e a saída oficial de cada erro conhecida antes do pânico. Quem confere o build de cinco dígitos, o TPM e o Bluetooth em cinco minutos evita horas de tentativa e erro em janeiro.</blockquote>
+
+        <h2>Na prática: como aplicar isso hoje</h2>
+        <p>Faça este <strong>primeiro passo hoje</strong>, em minutos, antes de qualquer compra: <strong>1)</strong> anote a sua versão e o build em Configurações &gt; Sistema &gt; Sobre — depois da KB5135566, o esperado é terminar em <strong>.10248</strong>; <strong>2)</strong> rode o Windows Update até não restar pacote pendente — se a chamada por Bluetooth falhou, confirme que entrou também a atualização de <strong>11 de dezembro (KB5143899)</strong> ou posterior; <strong>3)</strong> se a instalação travar no erro <strong>0x800f081f</strong>, não formate: use Configurações &gt; Sistema &gt; Recuperação &gt; “Reinstalar agora”, a reparação oficial que preserva arquivos, aplicativos e configurações; <strong>4)</strong> em máquina de trabalho, confira se alguma política, script ou filtro ainda usa <strong>9999</strong> como build máximo — com cinco dígitos, ele pode marcar a máquina como fora de conformidade à toa; <strong>5)</strong> feche com um teste rápido: reinicie, abra os programas do dia a dia, teste impressão e uma chamada por Bluetooth. Se você quer transformar esse improviso de fim de ano em método — diagnóstico na ordem certa, registro do atendimento e prevenção em vez de apagar incêndio —, é exatamente esse passo a passo que eu organizo no <a href="suporte-ti-na-pratica.html?utm_source=blog&amp;utm_medium=organico&amp;utm_campaign=artigo-27-windows-kb5135566">Suporte de TI na Prática</a>, o meu guia completo de método, troubleshooting e carreira por <strong>R$ 47</strong>. E se preferir que eu faça essa conferência no seu computador ou notebook, conheça os meus <a href="servicos-ti.html?utm_source=blog&amp;utm_medium=organico&amp;utm_campaign=artigo-27-windows-kb5135566">Serviços de TI em São Roque, Mairinque e Alumínio</a>.</p>
+        <p>📚 Fonte: página oficial de suporte da Microsoft, “8 de dezembro de 2026 — KB5135566 (builds do sistema operacional 26300.10248, 26200.10248 e 26100.10248)”, consultada em 29 de dezembro de 2026: <a href="https://support.microsoft.com/pt-br/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update" target="_blank" rel="noopener">página oficial da Microsoft sobre a KB5135566</a></p>
+      </article>
+
+      <div class="cta-box">
+        <div class="cta-inner">
+          <h3>Suporte com método, não com improviso</h3>
+          <p>O <strong>Suporte de TI na Prática</strong> organiza o que eu aprendi em mais de 10 anos de suporte, infraestrutura e redes: método de troubleshooting, diagnóstico na ordem certa e carreira — para você resolver sem tentativa e erro. Preço real: <strong>R$ 47</strong>.</p>
+          <a class="btn" href="https://pay.hotmart.com/T108831493I?utm_source=blog&amp;utm_medium=artigo&amp;utm_campaign=caca_caixa" target="_blank" rel="noopener">Quero o Suporte de TI na Prática — R$ 47</a>
+          <p class="cta-contact">Já é cliente? <a href="https://docs.google.com/forms/d/e/1FAIpQLSc9dkcPNC_MmEghwBLlDldL6R5odMhf77xBd8hRZWYqQ2xjRA/viewform" target="_blank" rel="noopener">Avalie um produto e ajude a melhorar as próximas edições</a></p>
+          <p class="cta-contact">Prefere falar antes? <a href="mailto:vinicalmendanha@gmail.com">Escrever por e-mail</a></p>
+        </div>
+        <a class="back-link" href="index.html#artigos">← Voltar para os artigos</a>
+      </div>
+
+      <div class="related">
+        <h2>Continue lendo</h2>
+        <div class="articles">
+          <a class="post-card" href="artigo-7.html">
+            <img src="assets/artigo7.jpg" alt="Capa do artigo sobre o Patch Tuesday de dezembro e como atualizar o Windows do jeito certo" />
+            <div class="post-body">
+              <div class="post-meta">Suporte de TI na prática · Atualizações do Windows · 6 min</div>
+              <h3>Patch Tuesday de dezembro: atualize o Windows hoje, do jeito certo</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+          <a class="post-card" href="artigo-26.html">
+            <img src="assets/artigo26.jpg" alt="Capa do artigo: mapa do Brasil com cabos de fibra óptica luminosos ligando cidades e casas, com um roteador doméstico de portas gigabit em primeiro plano e um medidor de velocidade" />
+            <div class="post-body">
+              <div class="post-meta">Tecnologia no Brasil · Conectividade e fibra óptica · 6 min</div>
+              <h3>Fibra em 100% dos municípios e internet média de 1 Gbps até 2027: o plano da Anatel e o que ele muda na sua casa</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+            <p>Tecnologia todo dia: história, IA, lançamentos e dicas práticas de TI — fatos verificados, com fonte e sem enrolação.</p>
+          </div>
+          <ul class="footer-links">
+            <li><a href="artigo-1.html">Mentalidade</a></li>
+            <li><a href="artigo-2.html">Dias difíceis</a></li>
+            <li><a href="artigo-3.html">Ritual diário</a></li>
+            <li><a href="artigo-4.html">Primeiro site do mundo</a></li>
+            <li><a href="artigo-5.html">Gemini 4 Live</a></li>
+            <li><a href="artigo-6.html">Auto Browse no AI Plus</a></li>
+            <li><a href="artigo-7.html">Patch Tuesday de dezembro</a></li>
+            <li><a href="artigo-8.html">ia-Marcas do INPI</a></li>
+            <li><a href="artigo-9.html">Roaming de IoT até 2030</a></li>
+            <li><a href="artigo-10.html">GPT-6.3 Astra</a></li>
+            <li><a href="artigo-11.html">Painel do PERT da Anatel</a></li>
+            <li><a href="artigo-12.html">Instituto Nacional de IA (INIA)</a></li>
+            <li><a href="artigo-13.html">Falha no Narrador do Windows</a></li>
+            <li><a href="artigo-14.html">IA que não escreve, decide</a></li>
+            <li><a href="artigo-15.html">IA saiu da tela: padrão MHS</a></li>
+            <li><a href="artigo-16.html">Gemini Titanium: IA caçadora de falhas</a></li>
+            <li><a href="artigo-17.html">Supercomputador do Rio para IA</a></li>
+            <li><a href="artigo-18.html">SpaceX lança satélites da Amazon Leo</a></li>
+            <li><a href="artigo-19.html">Marco legal da IA em votação</a></li>
+            <li><a href="artigo-20.html">5G é 1 em cada 4 acessos no Brasil</a></li>
+            <li><a href="artigo-21.html">Anúncios irregulares e homologação Anatel</a></li>
+            <li><a href="artigo-22.html">Agenda da ANPD 2027-2028 e IA generativa</a></li>
+            <li><a href="artigo-23.html">471.843 chaves Pix expostas e o golpe do aviso</a></li>
+            <li><a href="artigo-24.html">Agentes de IA falham em 3 de cada 10 tarefas</a></li>
+            <li><a href="artigo-25.html">128 mil citações inventadas por IA na ciência</a></li>
+            <li><a href="artigo-26.html">Fibra em 100% dos municípios e 1 Gbps até 2027</a></li>
+            <li><a href="artigo-27.html">Última atualização do Windows 11 de 2026: checklist</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+          </ul>
+        </div>
+        <p class="copyright">© 2026 Blog Forja Tech · Vinícius Almendanha de Souza · São Roque-SP</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
