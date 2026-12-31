@@ -199,6 +199,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://vinicalsouza.github.io/blog-vinicius/geracoes.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://vinicalsouza.github.io/blog-vinicius/fe-em-movimento.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
