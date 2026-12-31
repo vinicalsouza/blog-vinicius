@@ -39,5 +39,6 @@ Os 10 artigos do blog são **textos originais**, escritos a partir do material d
 - `artigo26.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-28 (mapa do Brasil com cabos de fibra óptica luminosos ligando cidades e casas, com roteador doméstico de portas gigabit em primeiro plano).
 - `artigo27.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-29 (notebook exibindo tela de atualização de software com escudo e marcas de conferência, lista de verificação impressa, chave de fenda e headset, com calendário virando para janeiro de 2027 ao fundo).
 - `artigo28.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-30 (sala de audiência formal com mesa curva, cinco microfones vazios e esfera luminosa de rede de IA ao centro, com balança e livro de regras sobre a mesa).
+- `artigo29.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-31 (celular e roteador Wi-Fi sobre uma mesa, calendário com o dia 31 circulado em vermelho, documento oficial com selo, lista de conferência e lupa sobre a letra miúda de uma fatura).
 
 Nenhuma imagem de terceiro é usada neste blog.
