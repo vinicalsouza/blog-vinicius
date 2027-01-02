@@ -41,5 +41,6 @@ Os 10 artigos do blog são **textos originais**, escritos a partir do material d
 - `artigo28.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-30 (sala de audiência formal com mesa curva, cinco microfones vazios e esfera luminosa de rede de IA ao centro, com balança e livro de regras sobre a mesa).
 - `artigo29.jpg`: ilustração **gerada por IA** para este blog, criada em 2026-12-31 (celular e roteador Wi-Fi sobre uma mesa, calendário com o dia 31 circulado em vermelho, documento oficial com selo, lista de conferência e lupa sobre a letra miúda de uma fatura).
 - `artigo30.jpg`: ilustração **gerada por IA** para este blog, criada em 2027-01-01 (mapa do Brasil formado por linhas de rede e nós de IP, sinal .br protegido por escudo, servidores e cabos de fibra, documento oficial com selo e calendário de ano novo).
+- `artigo31.jpg`: ilustração **gerada por IA** para este blog, criada em 2027-01-02 (sala de servidores com servidor de rack antigo, calendário de janeiro com o dia 12 circulado em vermelho, prancheta com lista de conferência, escudo desvanecendo, ampulheta e servidor moderno ao lado).
 
 Nenhuma imagem de terceiro é usada neste blog.

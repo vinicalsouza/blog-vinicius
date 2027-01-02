@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WQSJFX4TKT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-WQSJFX4TKT");
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Suporte estendido do Windows Server 2016 termina em 12/1/2027, diz a Microsoft. Veja o que para, o ESU até 2030 e o checklist para migrar a tempo." />
+    <meta property="og:title" content="Windows Server 2016 perde o suporte em 12 de janeiro: o checklist de 10 dias para não ficar sem correção" />
+    <meta property="og:description" content="A página oficial de ciclo de vida da Microsoft marca o fim do suporte estendido do Windows Server 2016 para 12 de janeiro de 2027, nas edições Datacenter, Essentials, MultiPoint Premium e Standard. Veja o que para de verdade, como funciona a ponte paga do ESU até 2030 e o checklist prático para inventariar e migrar a tempo." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://vinicalsouza.github.io/blog-vinicius/artigo-31.html" />
+    <link rel="canonical" href="https://vinicalsouza.github.io/blog-vinicius/artigo-31.html" />
+    <meta property="og:image" content="https://vinicalsouza.github.io/blog-vinicius/assets/artigo31.jpg" />
+    <link rel="icon" href="data:," />
+    <title>Windows Server 2016 perde o suporte em 12 de janeiro: checklist de 10 dias — Blog Forja Tech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="progress"></div>
+    <header>
+      <div class="wrap">
+        <nav class="nav" aria-label="Navegação principal">
+          <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+          <button class="menu-btn" aria-label="Abrir menu">☰</button>
+          <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#artigos">Artigos</a></li>
+            <li><a href="index.html#pilares">Pilares</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="servicos-ti.html">Serviços</a></li>
+            <li><a href="index.html#sobre">Sobre o autor</a></li>
+            <li><a href="index.html#receber">Receber conteúdo</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="article-hero">
+        <div class="wrap">
+          <span class="eyebrow">Tutorial prático · Suporte de TI e servidores</span>
+          <h1>Windows Server 2016 perde o suporte em 12 de janeiro: o checklist de 10 dias para não ficar sem correção</h1>
+          <div class="article-meta">
+            <span>Por Vinícius Almendanha de Souza</span>
+            <span>2 de janeiro de 2027</span>
+            <span>6 min de leitura</span>
+          </div>
+          <p class="ouvir-wrap"><button type="button" class="btn btn-ouvir" aria-pressed="false">🔊 Ouvir este artigo</button></p>
+          <div class="audio-wrap">
+            <p class="audio-label">🎧 Ouça o artigo em áudio, com voz natural:</p>
+            <audio controls preload="none" src="assets/artigo-31.mp3">Seu navegador não suporta áudio. <a href="assets/artigo-31.mp3">Baixe o arquivo MP3</a>.</audio>
+          </div>
+          <img src="assets/artigo31.jpg" alt="Capa do artigo: ilustração de uma sala de servidores com um servidor de rack mais antigo, um calendário de parede de janeiro com o dia 12 circulado em vermelho, uma prancheta com lista de conferência, um escudo desvanecendo, uma ampulheta e um servidor moderno brilhando ao lado, sugerindo a migração" />
+        </div>
+      </div>
+
+      <article class="article-body">
+        <p>Faltam <strong>10 dias</strong>. Na página oficial de ciclo de vida da <strong>Microsoft</strong>, o <strong>Windows Server 2016</strong> aparece com o fim do suporte estendido marcado para <strong>12 de janeiro de 2027</strong> — e isso vale para as quatro edições listadas pela própria Microsoft: <strong>Datacenter, Essentials, MultiPoint Premium e Standard</strong>. Em mais de 10 anos de suporte de TI, infraestrutura e redes, eu vi muito servidor “esquecido” rodando arquivo, impressão, Active Directory e sistema interno de empresa pequena sem ninguém lembrar a versão. É exatamente esse servidor que este prazo alcança. Hoje, como estudante de Sistemas para Internet na FATEC São Roque, eu traduzo o que a data significa, o que ela não significa e o checklist para resolver em dias, não em pânico.</p>
+
+        <h2>O que a página oficial diz, sem rodeio</h2>
+        <p>O Windows Server 2016 segue a <strong>Política de Ciclo de Vida Fixo</strong> da Microsoft. Ele foi lançado em outubro de 2016, o suporte principal terminou em <strong>janeiro de 2022</strong> e, desde então, ele vive de suporte estendido — na prática, correções de segurança. É essa última fase que termina agora, em <strong>12 de janeiro de 2027</strong>. A mesma página registra que os <strong>contêineres lançados com o Windows Server 2016 seguem as mesmas datas</strong> de ciclo de vida. Ou seja: não é só o servidor “principal” da empresa que entra na conta; qualquer máquina, física ou virtual, ainda nessa versão entra junto.</p>
+
+        <h2>O servidor não desliga no dia 13 — e é aí que mora o risco</h2>
+        <p>Nada apaga, nada trava, nada deixa de ligar no dia seguinte. O servidor continua servindo arquivos, autenticando usuário e rodando o sistema de sempre. O que para é o fluxo de <strong>correções</strong>: a partir do fim do suporte estendido, uma vulnerabilidade nova descoberta no Windows Server 2016 <strong>não recebe a correção mensal regular</strong> para quem ficar fora de qualquer cobertura paga. Na prática de suporte, sistema sem correção vira alvo fácil justamente porque o atacante também sabe o calendário: ele procura primeiro quem ficou para trás. Por isso o problema não é “vai parar de funcionar” — é “vai continuar funcionando, cada vez mais exposto”.</p>
+
+        <h2>ESU: a ponte paga que compra até três anos</h2>
+        <p>Para quem não consegue migrar a tempo, a própria tabela da Microsoft lista a saída temporária: as <strong>Atualizações de Segurança Estendidas (ESU)</strong>, em três períodos anuais — o Ano 1 começa logo após o fim do suporte, em janeiro de 2027, e o Ano 3 termina em <strong>janeiro de 2030</strong>. É uma ponte, não uma aposentadoria do problema: ela mantém correções de segurança por um tempo limitado, enquanto a migração de verdade é planejada. Quem não tem nenhum servidor 2016, não precisa de ESU; quem tem e não vai conseguir trocar tudo em 10 dias, precisa ao menos decidir, servidor por servidor, entre migrar agora, cobrir com ESU ou desligar o que não serve mais.</p>
+
+        <h2>Checklist de 10 dias, do jeito que se faz no suporte</h2>
+        <p><strong>1) Inventarie antes de decidir.</strong> Liste todos os servidores e confira a versão em cada um: o Windows Server 2016 é a versão 1607, build 14393. Anote função (arquivos, AD, impressão, banco, sistema interno), quem depende dele e se é físico ou virtual. <strong>2) Aplique a última rodada e faça backup conferido.</strong> Antes de qualquer troca, deixe o servidor atualizado e com backup testado — backup que nunca foi restaurado é só uma esperança. <strong>3) Decida o destino de cada um.</strong> Migrar para uma versão com suporte, cobrir temporariamente com ESU ou aposentar: a decisão é por servidor, nunca “depois a gente vê” para todos. <strong>4) Teste o que roda em cima.</strong> Sistema interno, banco de dados e impressoras precisam ser validados na versão nova antes da virada, não depois que o usuário reclamou. <strong>5) Registre tudo.</strong> Versão antiga, destino escolhido, data e responsável, numa lista só — é esse registro que impede o próximo prazo de virar surpresa de novo.</p>
+
+        <blockquote>Servidor sem suporte não para de trabalhar: ele para de ser corrigido. Quem inventaria antes do prazo troca no seu ritmo; quem descobre depois, troca no ritmo do problema.</blockquote>
+
+        <h2>Na prática: como aplicar isso hoje</h2>
+        <p>Faça este <strong>primeiro passo hoje</strong>, em minutos, antes de qualquer compra: abra a lista dos servidores que você ou a sua empresa usam e anote, para cada um, <strong>1)</strong> a versão do Windows Server; <strong>2)</strong> a função dele; <strong>3)</strong> quem depende dele todo dia. Se algum aparecer como 2016, ele entra no prazo de 12 de janeiro — e a decisão sobre ele não pode esperar fevereiro. Guardar esse inventário e transformar prazo em plano é exatamente o método que eu ensino no <a href="suporte-ti-na-pratica.html?utm_source=blog&amp;utm_medium=organico&amp;utm_campaign=artigo-31-server-2016-fim-suporte">Suporte de TI na Prática</a>, o meu guia de método, diagnóstico e carreira em suporte, por <strong>R$ 47</strong>: quem documenta o ambiente não é pego de surpresa por calendário nenhum. E, se o seu caso é o PC ou notebook do dia a dia, releia também o artigo com o <a href="artigo-27.html?utm_source=blog&amp;utm_medium=organico&amp;utm_campaign=artigo-31-server-2016-fim-suporte">checklist da última atualização do Windows 11 de 2026</a>.</p>
+        <p>📚 Fonte: página oficial “Windows Server 2016 — Microsoft Lifecycle”, da Microsoft Learn, consultada em 2 de janeiro de 2027: Política de Ciclo de Vida Fixo; edições Datacenter, Essentials, MultiPoint Premium e Standard; lançamento em outubro de 2016; fim do suporte principal em janeiro de 2022; fim do suporte estendido em 12 de janeiro de 2027; períodos de ESU Ano 1, Ano 2 e Ano 3, com o último terminando em janeiro de 2030; contêineres do Windows Server 2016 com as mesmas datas: <a href="https://learn.microsoft.com/en-au/lifecycle/products/windows-server-2016" target="_blank" rel="noopener">Windows Server 2016 — Microsoft Lifecycle, no Microsoft Learn</a></p>
+      </article>
+
+      <div class="cta-box">
+        <div class="cta-inner">
+          <h3>Prazo de suporte não pega quem tem inventário</h3>
+          <p>O <strong>Suporte de TI na Prática</strong> traz método, diagnóstico e organização para quem cuida de computadores, servidores, redes e usuários — inventário, registro e rotina, a partir de experiência real de suporte. Preço real: <strong>R$ 47</strong>.</p>
+          <a class="btn" href="https://pay.hotmart.com/T108831493I?utm_source=blog&amp;utm_medium=artigo&amp;utm_campaign=caca_caixa" target="_blank" rel="noopener">Quero o Suporte de TI na Prática — R$ 47</a>
+          <p class="cta-contact">Já é cliente? <a href="https://docs.google.com/forms/d/e/1FAIpQLSc9dkcPNC_MmEghwBLlDldL6R5odMhf77xBd8hRZWYqQ2xjRA/viewform" target="_blank" rel="noopener">Avalie um produto e ajude a melhorar as próximas edições</a></p>
+          <p class="cta-contact">Prefere falar antes? <a href="mailto:vinicalmendanha@gmail.com">Escrever por e-mail</a></p>
+        </div>
+        <a class="back-link" href="index.html#artigos">← Voltar para os artigos</a>
+      </div>
+
+      <div class="related">
+        <h2>Continue lendo</h2>
+        <div class="articles">
+          <a class="post-card" href="artigo-27.html">
+            <img src="assets/artigo27.jpg" alt="Capa do artigo: notebook sobre uma mesa limpa exibindo uma tela de atualização de software com escudo e marcas de conferência, lista de verificação impressa, chave de fenda e headset, com calendário virando para janeiro de 2027 ao fundo" />
+            <div class="post-body">
+              <div class="post-meta">Tutorial prático · Suporte de TI e Windows 11 · 6 min</div>
+              <h3>Última atualização do Windows 11 de 2026: o checklist de suporte para fechar o ano sem erro</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+          <a class="post-card" href="artigo-7.html">
+            <img src="assets/artigo7.jpg" alt="Capa do artigo: notebook com escudo de atualização do Windows e uma folha de checklist ao lado" />
+            <div class="post-body">
+              <div class="post-meta">Suporte de TI na prática · 6 min</div>
+              <h3>Patch Tuesday de dezembro: atualize o Windows hoje, do jeito certo</h3>
+              <span class="read-more">Ler artigo →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <a class="logo" href="index.html">Blog <span>Forja Tech</span></a>
+            <p>Tecnologia todo dia: história, IA, lançamentos e dicas práticas de TI — fatos verificados, com fonte e sem enrolação.</p>
+          </div>
+          <ul class="footer-links">
+            <li><a href="artigo-1.html">Mentalidade</a></li>
+            <li><a href="artigo-2.html">Dias difíceis</a></li>
+            <li><a href="artigo-3.html">Ritual diário</a></li>
+            <li><a href="artigo-4.html">Primeiro site do mundo</a></li>
+            <li><a href="artigo-5.html">Gemini 4 Live</a></li>
+            <li><a href="artigo-6.html">Auto Browse no AI Plus</a></li>
+            <li><a href="artigo-7.html">Patch Tuesday de dezembro</a></li>
+            <li><a href="artigo-8.html">ia-Marcas do INPI</a></li>
+            <li><a href="artigo-9.html">Roaming de IoT até 2030</a></li>
+            <li><a href="artigo-10.html">GPT-6.3 Astra</a></li>
+            <li><a href="artigo-11.html">Painel do PERT da Anatel</a></li>
+            <li><a href="artigo-12.html">Instituto Nacional de IA (INIA)</a></li>
+            <li><a href="artigo-13.html">Falha no Narrador do Windows</a></li>
+            <li><a href="artigo-14.html">IA que não escreve, decide</a></li>
+            <li><a href="artigo-15.html">IA saiu da tela: padrão MHS</a></li>
+            <li><a href="artigo-16.html">Gemini Titanium: IA caçadora de falhas</a></li>
+            <li><a href="artigo-17.html">Supercomputador do Rio para IA</a></li>
+            <li><a href="artigo-18.html">SpaceX lança satélites da Amazon Leo</a></li>
+            <li><a href="artigo-19.html">Marco legal da IA em votação</a></li>
+            <li><a href="artigo-20.html">5G é 1 em cada 4 acessos no Brasil</a></li>
+            <li><a href="artigo-21.html">Anúncios irregulares e homologação Anatel</a></li>
+            <li><a href="artigo-22.html">Agenda da ANPD 2027-2028 e IA generativa</a></li>
+            <li><a href="artigo-23.html">471.843 chaves Pix expostas e o golpe do aviso</a></li>
+            <li><a href="artigo-24.html">Agentes de IA falham em 3 de cada 10 tarefas</a></li>
+            <li><a href="artigo-25.html">128 mil citações inventadas por IA na ciência</a></li>
+            <li><a href="artigo-26.html">Fibra em 100% dos municípios e 1 Gbps até 2027</a></li>
+            <li><a href="artigo-27.html">Última atualização do Windows 11 de 2026: checklist</a></li>
+            <li><a href="artigo-28.html">Cinco CEOs de IA no Congresso dos EUA</a></li>
+            <li><a href="artigo-29.html">Prazo da Anatel: planos antigos acabam hoje</a></li>
+            <li><a href="artigo-30.html">Norma 4 sai de cena: quem cuida do .br não muda</a></li>
+            <li><a href="artigo-31.html">Windows Server 2016: suporte acaba em 12 de janeiro</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+          </ul>
+        </div>
+        <p class="copyright">© 2027 Blog Forja Tech · Vinícius Almendanha de Souza · São Roque-SP</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
